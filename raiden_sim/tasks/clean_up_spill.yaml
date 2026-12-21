@@ -1,0 +1,47 @@
+schema: raiden_sim.task/1
+name: clean_up_spill
+description: >-
+  CleanUpSpill: the blue enamel mug lies on its side on the grey mat with coffee spilled in
+  front of its opening; set the mug upright and wipe the spill up with the folded bar mop towel.
+  Initial conditions from the task's ID bank.
+station_tasks: [CleanUpSpill]
+station: yam_default
+robot: yam_pro_finray
+objects:
+  # The rubber rim gives way under a wrist camera; only the grippers touch the mat.
+  mat: {asset: dog_mat, kind: kinematic, robot_contact: fingers}
+  # The mug's frame is its resting pose here, on its side: the cup's axis is its +x (opening at
+  # +x), so upright means +x up.
+  mug: {asset: mug_blue, kind: rigid, material: mug_blue/v1}
+  # The folded towel as a soft pad that bends smoothly and stays bunched where it is pinched.
+  towel: {asset: bar_mop_towel_white_folded, kind: deformable, material: towel_bar_mop_folded/v6}
+  # The puddle drawn per episode, about the size and shape the operators pour.
+  spill: {kind: field, material: coffee_spill/v4, support: mat, cloth: towel}
+layout:
+  # The mat keeps its most common pose in every IC.
+  sampler: bank
+  bank: clean_up_spill_id
+  objects:
+    mat: {kind: mat}
+    mug: {kind: mug, support: mat}
+    towel: {kind: towel, support: mat}
+    spill: {kind: spill, support: mat}
+# Flex elasticity needs the discrete integrator.
+physics:
+  # The followers act about 60 ms after a command.
+  command_delay_s: 0.06
+  integrator: discrete
+  settle_s: 1.0
+# The station's gripper (see toast_bread.yaml).
+gripper:
+  # With the drawn Fin Ray wrap (finray_visual), the wrist camera holding the towel sees the
+  # fingers shut on the cloth, as on the station (render only).
+  finray_visual_k: 2500.0
+  drive: force_limited
+  squeeze_n: 50.0
+  max_speed: 4.6
+  stiffness: 10000.0
+  damping: 50.0
+  friction: 1.0
+  solref_timeconst: 0.005
+  solimp: 0.99

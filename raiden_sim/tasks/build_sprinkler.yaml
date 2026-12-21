@@ -1,0 +1,36 @@
+schema: raiden_sim.task/1
+name: build_sprinkler
+description: >-
+  BuildSprinkler: the sprinkler body, its internal spring (riser) and cap on the table; slot the
+  spring into the body, seat the cap on top and set the assembly down. The cap's thread is a
+  constraint (physics thread_nut, raiden_sim.world.thread): the cap catches on the body's thread
+  when set down on its axis and screws on and off it. Initial conditions from the task's ID bank.
+station_tasks: [BuildSprinkler]
+station: yam_default
+robot: yam_pro_finray
+objects:
+  body: {asset: sprinkler_body, kind: rigid}
+  riser: {asset: sprinkler_spring, kind: rigid}
+  cap: {asset: sprinkler_cap, kind: rigid}
+layout:
+  sampler: bank
+  bank: build_sprinkler_id
+  objects:
+    body: {kind: body}
+    riser: {kind: riser}
+    cap: {kind: cap}
+physics:
+  settle_s: 1.0
+  # The collision threads alone jam a cap set down straight, and a small push at its rim knocks a
+  # cap with one turn engaged off; the constraint catches it and holds it as a real thread does.
+  thread_nut: true
+# The station's gripper (see toast_bread.yaml).
+gripper:
+  drive: force_limited
+  squeeze_n: 50.0
+  max_speed: 4.6
+  stiffness: 10000.0
+  damping: 50.0
+  friction: 1.0
+  solref_timeconst: 0.005
+  solimp: 0.99

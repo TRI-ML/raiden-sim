@@ -1,0 +1,51 @@
+schema: raiden_sim.material/1
+name: mug_blue
+version: 1
+model: rigid
+status: fitted
+asset: mug_blue
+summary: >-
+  CleanUpSpill's enamel mug with a thin-walled collision: 36 wall slabs between 40.2 and 42.6 mm
+  from the cup's axis and a 2.5 mm bottom disc in place of the bundle's 16 wall and bottom hulls
+  (7.5 mm thick, faceted inside), so a finger inside the rim does not wedge between hulls while the
+  hand rights the mug. Contact fields as the bundle object's.
+params:
+  mass: null
+  cup_wall:
+    axis: x
+    centre: [0.0105, 0.0425]
+    r_in: 0.0402
+    r_out: 0.0426
+    range: [-0.0415, 0.0415]
+    bottom: 0.0025
+    segments: 36
+    keep: [collision_1, collision_5, collision_13, collision_17, collision_18, collision_19, collision_22, collision_23]
+  friction: [0.8, 0.005, 0.0001]
+  solref: [0.02, 1.0]
+  solimp: [0.9, 0.95, 0.001]
+  condim: 3
+  priority: 0
+basis:
+  cup_wall: >-
+    The drawn cup (visual mesh): axis +x through (y, z) = (10.5, 42.5) mm, side wall between 40.3 and
+    42.6 mm, bottom from -41.5 to -39.0 mm, rim at +41.5 mm, handle at 195-245 degrees. The bundle's
+    convex wall hulls reach in to 35.1-37.9 mm (chords of 30-60 degree arcs), so the collision wall
+    was up to 7.5 mm thick with creases between hulls; 36 slabs leave 0.15 mm of chord sag. The eight
+    handle hulls are kept.
+  mass: The bundle's measured mass.
+  friction: The bundle object's (0.8), unchanged.
+  solref: MuJoCo's default, as the bundle object has.
+  solimp: MuJoCo's default, as the bundle object has.
+  condim: As the bundle object (3).
+  priority: As the bundle object (0), so the Fin Ray sheet's friction still applies to the fingers' contacts.
+fit:
+  method: >-
+    The operators' CleanUpSpill teleop demos replayed on the simulated station, logging every
+    finger-mug contact and scoring the task (mug upright about its +x axis).
+  data: CleanUpSpill training demos 1-20.
+  objective: The operators' righting grasps hold the mug with the squeeze the gripper gives, not wedged.
+  result:
+    replay_20: {mug_upright: 14, clean: 12, success: 8}
+  limits: >-
+    The replays grasp the mug deeper than the operators did (the rim reaches the fingers' tapered
+    bases), a hand-to-mug alignment the collision does not change.

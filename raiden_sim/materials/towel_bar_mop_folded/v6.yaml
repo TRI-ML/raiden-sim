@@ -1,0 +1,49 @@
+schema: raiden_sim.material/1
+name: towel_bar_mop_folded
+version: 6
+model: flex_pad
+status: prior
+asset: bar_mop_towel_white_folded
+summary: >-
+  CleanUpSpill's folded bar mop towel as a 26 mm soft pad that behaves like the real terry stack:
+  four quadratic cells a side, so a corner or an edge folds on its own, stiff enough for four
+  layers that grip each other, plastic past 3 percent strain and damped, so a bunch the fingers
+  made stays bunched instead of springing flat after a release.
+params:
+  mass: 0.0596
+  size: [0.189, 0.216, 0.026]
+  count: [16, 18, 4]
+  cellcount: [4, 4, 1]
+  dof: quadratic
+  young: 1000.0
+  poisson: 0.45
+  damping: 0.3
+  yield: 0.03
+  radius: 0.003
+  friction: [1.5, 0.005, 0.0001]
+  solref: [0.004, 1.0]
+  condim: 4
+basis:
+  cellcount: >-
+    Four quadratic cells a side, 9 x 9 x 3 nodes: a corner or an edge folds on its own instead of the
+    whole towel bending as one panel. More cells cost more per step and kept no more of their shape
+    after a release.
+  dof: Quadratic cells bend within themselves, so the pad drapes smoothly.
+  young: >-
+    Terry layers grip each other, so the stack bends stiffer than four loose layers: 1 kPa held in all
+    20 operator replays; 1.5-2 kPa missed some regrasps.
+  yield: >-
+    Stretch plasticity (a pad yields on its cells' strain) at 3 percent: a pinch leaves its squeeze in
+    the towel. 1-5 percent behaved alike.
+  damping: >-
+    The real towel does not spring back to its shape: damped at 0.3 a released bunch keeps most of its
+    bend for a second and the operators' regrasps close on it.
+  mass: The folded towel, weighed.
+  size: The bundle's quarter-folded stack, 26 mm.
+  count: Collision points about 12 mm apart in plane, four layers.
+  poisson: High, as a loose textile stack.
+  radius: 3 mm, so 6-9 mm of towel stays between the fingers.
+  friction: Terry on TPU.
+  solref: MuJoCo's default time constant, critically damped.
+  condim: Sliding and torsional friction (a finite contact patch).
+fit: null

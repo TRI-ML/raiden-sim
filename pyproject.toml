@@ -1,0 +1,57 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "raiden-sim"
+version = "0.4.0"
+description = "Simulated YAM station for Raiden: every rd command, without the hardware"
+readme = "README.md"
+license = { text = "CC-BY-NC-4.0" }
+requires-python = ">=3.11,<3.12"
+dependencies = [
+  # Station code. raiden-sim only provides hardware; Raiden runs unchanged.
+  "raiden[dataset]>=2.0.0.dev0",  # [dataset]: rd convert writes LeRobot (PyAV, pyarrow)
+  # Physics is pinned exactly: recordings store this version and replay
+  # refuses another. 4.0 brings flex elasto-plasticity and discrete elastic
+  # rods for the deformable tasks. i2rt pins 3.3.5 for the leader arms'
+  # gravity compensation; [tool.uv] overrides it (its kinematics and gravity
+  # compensation tests pass on 4.0).
+  "mujoco==4.0.0",
+  "numpy>=1.24",
+  "scipy>=1.11",
+  "opencv-contrib-python>=4.8",
+  "pyyaml>=6.0",
+  "huggingface_hub>=0.30",
+]
+
+[project.optional-dependencies]
+viewer = ["viser>=1.0", "trimesh>=4.0", "pillow>=10"]
+# Blender rendering exports glTF here; Blender itself runs in its own Python
+# (``raiden-sim blender-setup``).
+blender = ["trimesh>=4.0", "pillow>=10"]
+# Gaussian-splat rooms; gsplat brings PyTorch and needs CUDA (Linux, NVIDIA).
+splat = ["gsplat>=1.5"]
+dev = ["ruff==0.15.0"]
+
+[project.entry-points."raiden.hardware"]
+sim = "raiden_sim.backend:create_backend"
+
+[project.entry-points."raiden.camera_formats"]
+simcam = "raiden_sim.camera:open_recording"
+
+[project.scripts]
+raiden-sim = "raiden_sim.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["raiden_sim"]
+
+[tool.ruff]
+line-length = 88
+
+[tool.uv]
+override-dependencies = ["mujoco==4.0.0"]
+
+[tool.uv.sources]
+# Raiden 2.0 from its public repository, at the release tag.
+raiden = { git = "https://github.com/TRI-ML/raiden.git", tag = "v2.0.0" }

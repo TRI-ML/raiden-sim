@@ -1,0 +1,41 @@
+schema: raiden_sim.task/1
+name: toast_bread
+description: >-
+  ToastBread: the toaster in the middle, a slice of bread on the cutting board on one side and a
+  plate on the other; put the bread in the toaster, push the lever, and place the toast on the
+  plate. Initial conditions from the task's ID bank.
+station_tasks: [ToastBread]
+station: yam_default
+robot: yam_pro_finray
+objects:
+  toaster: {asset: toaster, kind: rigid}
+  board: {asset: cutting_board_oxo, kind: rigid}
+  plate: {asset: plate_ikea_dinera_blue, kind: rigid}
+  # A crushable crumb stiff enough that a held slice stays flat, drawn with a smooth skin.
+  bread: {asset: bread_slice, kind: deformable, material: bread_slice/v10}
+layout:
+  sampler: bank
+  bank: toast_bread_id
+  objects:
+    toaster: {kind: toaster}
+    board: {kind: board}
+    plate: {kind: plate}
+    bread: {kind: bread, support: board}
+# Flex elasticity needs the discrete integrator.
+physics:
+  # The followers act about 60 ms after a command.
+  command_delay_s: 0.06
+  integrator: discrete
+  settle_s: 1.0
+# The station's gripper as measured in its demonstrations: its effort saturates at 1.03 N m for any
+# closure error above 1% of travel, which is i2rt's limit_gripper_force = 50 N plus 0.3 N m of
+# friction compensation, and it moves at up to 4.6 travels/s. Finger friction is TPU's.
+gripper:
+  drive: force_limited
+  squeeze_n: 50.0
+  max_speed: 4.6
+  stiffness: 10000.0
+  damping: 50.0
+  friction: 1.0
+  solref_timeconst: 0.005
+  solimp: 0.99

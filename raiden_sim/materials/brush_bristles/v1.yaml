@@ -1,0 +1,30 @@
+schema: raiden_sim.material/1
+name: brush_bristles
+version: 1
+model: bristle_pad
+status: prior
+asset: brush
+summary: >-
+  SweepBeans' hand brush: its rigid handle and head with the bristle tufts as one compliant
+  trilinear pad pinned to the head; the pad shears and compresses as the bristles bend.
+params:
+  mass: 0.015
+  head_mass: 0.1258
+  young: 5.0e4
+  poisson: 0.0
+  damping: 0.01
+  cellcount: [2, 1, 1]
+  radius: 0.001
+  friction: [0.7, 0.005, 0.0001]
+  solref: [0.004, 1.0]
+  condim: 4
+basis:
+  mass: A share of the brush's weighed 140.8 g for the bristles.
+  head_mass: The rest of the 140.8 g.
+  young: >-
+    Effective modulus of a bed of stiff nylon bristles bending, 1e4 to 1e5 Pa. Unmeasured: to be fit
+    from the pad's deflection under a known press and from bean capture per stroke.
+  poisson: Bristles bend sideways without bulging.
+  cellcount: Two cells along the brush so its toe and heel bend separately.
+  friction: Nylon on rubber and beans, about 0.7 (unmeasured).
+fit: null

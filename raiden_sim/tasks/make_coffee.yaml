@@ -1,0 +1,38 @@
+schema: raiden_sim.task/1
+name: make_coffee
+description: >-
+  MakeCoffee: the Keurig K-Mini on one side of the table with a coffee pod and the white mug near
+  it; hold the machine, open the lid, seat the pod, close the lid and put the mug on the drip tray.
+  Initial conditions from the task's ID bank (the pod and mug are placed relative to the Keurig, as
+  the bank defines them).
+station_tasks: [MakeCoffee]
+station: yam_default
+robot: yam_pro_finray
+objects:
+  keurig: {asset: coffee_maker, kind: rigid}
+  pod: {asset: coffee_pod, kind: rigid}
+  mug: {asset: mug_white, kind: rigid}
+layout:
+  sampler: bank
+  bank: make_coffee_id
+  objects:
+    keurig: {kind: keurig}
+    pod: {kind: pod}
+    mug: {kind: mug}
+physics:
+  # The followers act about 60 ms after a command.
+  command_delay_s: 0.06
+  settle_s: 1.0
+# The station's gripper (see toast_bread.yaml).
+gripper:
+  drive: force_limited
+  squeeze_n: 50.0
+  max_speed: 4.6
+  stiffness: 10000.0
+  damping: 50.0
+  friction: 1.0
+  solref_timeconst: 0.005
+  solimp: 0.99
+  # The pod's walls buckle round the Fin Ray fingers: an area contact that stops it pivoting out of
+  # the pinch.
+  rolling_friction: 0.01

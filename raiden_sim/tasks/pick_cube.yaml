@@ -1,0 +1,14 @@
+schema: raiden_sim.task/1
+name: pick_cube
+description: Pick up a red 5 cm cube within reach of the left arm.
+station: yam_default
+robot: yam_pro_finray
+objects:
+  cube:
+    kind: rigid
+    primitive: {type: box, size: [0.05, 0.05, 0.05], rgba: [0.9, 0.2, 0.2, 1.0], mass: 0.05}
+layout:
+  sampler: fixed
+  poses:
+    # Dropped from 14.5 cm above the table.
+    cube: {xy: [-0.1548, -0.1302], height: 0.145}

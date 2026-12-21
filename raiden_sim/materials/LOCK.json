@@ -1,0 +1,14 @@
+{
+  "schema": "raiden_sim.material_lock/2",
+  "note": "Released material versions, by the SHA-256 of their physics (model, asset, params); never change a locked version's physics, add a new version.",
+  "materials": {
+    "bread_slice/v10": "dc63f196d6ba656c9e8254476c96f1f9d48f286ddca01a045a2bcf8e5eb5bbda",
+    "brush_bristles/v1": "5a311a823831174e289abb3fdd9bd4da14638bdc632a85040988711feffb56ad",
+    "ceramic_mug/v1": "314a282be31e3027b9a3e9eeacc78454cf482a1d24509789c7f25e34ecaf9ca8",
+    "coffee_spill/v4": "c25904c9aa66651b6216528b21b01197289dc32cb055d408d9aa3ec530530adf",
+    "mug_blue/v1": "e2e27e4faebf52c0170f9e79c680f74f09858968e237c3ed09dc826343e56c1f",
+    "pinto_beans/v2": "860da6c9ff25b086788755c2b134431fd51d2e59750a030040a70d829fe28779",
+    "teabag/v6": "518ca6f61b21de46ab84272e92260cafbfc40fb9bcb78704d859409b97404b83",
+    "towel_bar_mop_folded/v6": "29b9052222b5e3bdb28b87e45d4220a9a3785244836058a9964c5ee3ba1bffcd"
+  }
+}

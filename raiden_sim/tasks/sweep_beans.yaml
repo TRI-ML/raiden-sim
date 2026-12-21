@@ -1,0 +1,46 @@
+schema: raiden_sim.task/1
+name: sweep_beans
+description: >-
+  SweepBeans: pinto beans scattered on the grey mat, a dustpan on one side and a hand brush on the
+  other; hold the pan flat and sweep every bean into it. Initial conditions from the task's ID
+  bank; the beans are scattered in its bean area.
+station_tasks: [SweepBeans]
+station: yam_default
+robot: yam_pro_finray
+objects:
+  # The rubber rim gives way under a wrist camera; only the grippers touch the mat.
+  mat: {asset: dog_mat, kind: kinematic, robot_contact: fingers}
+  dustpan: {asset: dust_pan, kind: rigid}
+  brush: {asset: brush, kind: rigid, material: brush_bristles/v1}
+  # About 16 beans in a disc whose radius is drawn per episode: a tight heap or a wide scatter, as
+  # the operators set them out.
+  beans: {kind: granular, material: pinto_beans/v2}
+layout:
+  # The mat keeps its most common pose in every IC.
+  sampler: bank
+  bank: sweep_beans_id
+  objects:
+    mat: {kind: mat}
+    dustpan: {kind: dustpan, support: mat}
+    brush: {kind: brush, support: mat}
+    beans: {kind: pile, support: mat}
+# Flex elasticity needs the discrete integrator.
+physics:
+  # The followers act about 60 ms after a command.
+  command_delay_s: 0.06
+  integrator: discrete
+  settle_s: 1.0
+  # The real pan's tray rolls a few degrees against its handle in the Fin Ray grip and stays flat
+  # on the mat; a rigid pan held by a slightly rolled wrist rides on one lip corner and the beans
+  # pass under it.
+  dustpan_hinge: {stiffness: 1.5, damping: 0.05}
+# The station's gripper (see toast_bread.yaml).
+gripper:
+  drive: force_limited
+  squeeze_n: 50.0
+  max_speed: 4.6
+  stiffness: 10000.0
+  damping: 50.0
+  friction: 1.0
+  solref_timeconst: 0.005
+  solimp: 0.99

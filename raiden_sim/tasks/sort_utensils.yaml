@@ -1,0 +1,47 @@
+schema: raiden_sim.task/1
+name: sort_utensils
+description: >-
+  SortUtensils: the divided cutlery tray in the middle with two each of the blue Cambridge Jubilee
+  forks, knives, dinner spoons and teaspoons around it; put every utensil in the tray, one type per
+  compartment. Initial conditions from the task's ID bank.
+station_tasks: [SortUtensils]
+station: yam_default
+robot: yam_pro_finray
+objects:
+  tray: {asset: utensil_tray, kind: rigid}
+  fork_1: {asset: fork_cambridge_blue, kind: rigid}
+  fork_2: {asset: fork_cambridge_blue, kind: rigid}
+  knife_1: {asset: knife_cambridge_blue, kind: rigid}
+  knife_2: {asset: knife_cambridge_blue, kind: rigid}
+  spoon_1: {asset: dinner_spoon_cambridge_blue, kind: rigid}
+  spoon_2: {asset: dinner_spoon_cambridge_blue, kind: rigid}
+  small_spoon_1: {asset: teaspoon_cambridge_blue, kind: rigid}
+  small_spoon_2: {asset: teaspoon_cambridge_blue, kind: rigid}
+layout:
+  # Every IC has two of each utensil, some resting in the tray's slots.
+  sampler: bank
+  bank: sort_utensils_id
+  objects:
+    tray: {kind: tray}
+    fork_1: {name: fork_1, support: tray}
+    fork_2: {name: fork_2, support: tray}
+    knife_1: {name: knife_1, support: tray}
+    knife_2: {name: knife_2, support: tray}
+    spoon_1: {name: spoon_1, support: tray}
+    spoon_2: {name: spoon_2, support: tray}
+    small_spoon_1: {name: small_spoon_1, support: tray}
+    small_spoon_2: {name: small_spoon_2, support: tray}
+physics:
+  # The followers act about 60 ms after a command.
+  command_delay_s: 0.06
+  settle_s: 1.0
+# The station's gripper (see toast_bread.yaml).
+gripper:
+  drive: force_limited
+  squeeze_n: 50.0
+  max_speed: 4.6
+  stiffness: 10000.0
+  damping: 50.0
+  friction: 1.0
+  solref_timeconst: 0.005
+  solimp: 0.99

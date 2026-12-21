@@ -1,0 +1,73 @@
+schema: raiden_sim.material/1
+name: bread_slice
+version: 10
+model: flex_volume
+status: fitted
+asset: bread_slice
+summary: >-
+  ToastBread's slice as a crushable crumb: stiff enough to hang from a pinch as a plate, yielding
+  past 5 percent strain so the fingers crush in, on a 4x4x2 lattice so a crush stays local. Its
+  drawn skin follows the lattice nodes through a Catmull-Rom spline, so a bent slice is drawn as a
+  smooth curve (render only).
+params:
+  young: 6.0e4
+  poisson: 0.2
+  damping: 0.1
+  yield: 0.05
+  cellcount:
+  - 4
+  - 4
+  - 2
+  radius: 0.0005
+  subdivide: 1
+  friction:
+  - 1.0
+  - 0.005
+  - 0.0001
+  solref:
+  - 0.004
+  - 1.0
+  condim: 4
+  skin_smooth: true
+basis:
+  young: >-
+    A real slice held by one edge hangs nearly flat, which for a uniform 20 mm plate takes a bending
+    modulus of order 100 kPa; 150 kPa and more did not crush under the fingers and slipped out of the
+    grasp, 40-60 kPa held.
+  poisson: A foam's, about 0.2.
+  damping: Damps the lattice's ringing after a grasp or a drop.
+  yield: >-
+    Crumb is a crushable foam: past 5 percent strain the squeezed region keeps its crushed shape, as a
+    pinched slice does, while bending under its own weight stays elastic.
+  cellcount: >-
+    4x4x2 keeps a crush to about a finger pad; coarser lattices let one fingertip compress a quarter
+    of the slice and bend it only along the middle, finer ones held fewer grasps.
+  radius: >-
+    The contact skin is the gap between the drawn slice and what it touches: 0.5 mm, so it rests on the
+    board and meets the fingers where it is drawn, and still fits the toaster's slots.
+  subdivide: >-
+    Flex contacts are skin-radius spheres at the collision surface's vertices, 8 mm apart on the
+    bundle's surface; one midpoint subdivision gives a stiff slice enough contacts on a finger pad to
+    stay in the grasp.
+  friction: Bread on TPU, about 1.
+  solref: MuJoCo's default time constant, critically damped.
+  condim: Sliding and torsional friction (a finite contact patch).
+  skin_smooth: >-
+    Finer lattices draw smoother but lost grasps in the demo replays, so the physics keeps the 4x4x2
+    lattice and only the drawn mesh is smoothed: the rest shape is drawn exactly and the replays are
+    identical with and without it.
+fit:
+  method: >-
+    The operators' teleop demos replayed on the simulated station calibrated as for each demo (the
+    arms following the recorded joints, the grippers the recorded commands), one replay drawn from the
+    calibrated cameras next to the real wrist and scene videos: the slice's rest gap, its bending while
+    carried and how it looks; then 30 demos replayed per candidate.
+  data: ToastBread training demos 1-30.
+  objective: A slice that rests and is touched where it is drawn and hangs from a pinch like the real one, without losing the operators' grasps.
+  result:
+    rest_gap_mm: 0.20
+    carried_bend_mm_rms: 3.5
+    replay_30: {bread_lifted: 18, in_toaster: 9, on_plate: 2, success: 1}
+  limits: >-
+    MuJoCo warns at load that the inertia is close to singular (lattice nodes with little of the
+    slice's mass around them); the replays run without errors.

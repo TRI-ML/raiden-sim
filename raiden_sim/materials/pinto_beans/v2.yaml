@@ -1,0 +1,50 @@
+schema: raiden_sim.material/1
+name: pinto_beans
+version: 2
+model: granular
+status: fitted
+summary: >-
+  SweepBeans' pinto beans, set out the way the real evaluations set them out: about 16 beans in a
+  disc whose radius is drawn each episode, a tight heap or a wide scatter as each operator makes
+  it, around the IC's pile centre.
+params:
+  variants: [pinto_bean, pinto_bean_2, pinto_bean_3]
+  count: [14, 18]
+  spacing: 0.006
+  friction: [0.6, 0.005, 0.0005]
+  solref: [0.004, 1.0]
+  condim: 6
+  radius_mix: [[0.275, 0.023, 0.034], [0.725, 0.040, 0.0975]]
+  centre_jitter: 0.020
+basis:
+  variants: Three scanned beans, drawn in turn.
+  count: >-
+    The real setups hold about 16 beans every time (the same handful goes back on the mat): bean area
+    / 76 mm^2 on setups that are less than half clumped, p25-p75 13.9-16.1, and visual counts of 16.
+  spacing: The smallest gap between beans when scattered. Real setups have more touching pairs (beans dropped together); not modelled.
+  friction: >-
+    Dry legume on rubber, about 0.5 to 0.7 sliding; rolling resistance 0.5 mm for a bean that rolls a
+    little (condim 6).
+  radius_mix: >-
+    The beans fill a uniform disc of radius sqrt(2) r_rms. Its size is the operator's style, not the
+    IC's (median r_rms from 1.8 cm, tight heaps, to 6.4 cm per operator): this two-uniform mixture is
+    the least-squares fit to the 179 setups' disc radii (25 quantiles).
+  centre_jitter: >-
+    The beans' centroid sits 2.0 / 2.1 cm (sd, x / y) from the IC's pile centre; less the centroid
+    noise of 16 beans in a disc, 2.0 cm.
+fit:
+  method: >-
+    The IC frames (ego and scene cameras, as placed, before the rollout) of every rollout of a real
+    evaluation; bean pixels in each camera back-projected onto the mat plane (2 mm grid), kept where
+    the other camera sees a bean within 15 mm. The same metrics on the beans as placed (200 seeds on
+    the ID bank) give the result below.
+  data: A SweepBeans ID evaluation on one station (35 ICs, 179 rollouts, 9 operators).
+  result:
+    r_rms_cm_p5_p25_p50_p75_p95: {real: [1.79, 2.35, 4.0, 5.29, 6.61], sim: [1.719, 2.228, 4.097, 5.376, 6.639]}
+    count_p25_p50_p75: {real: [13.9, 15.1, 16.1]}
+    count_p5_p50_p95: {sim: [14, 16, 18]}
+    centroid_offset_sd_cm_x_y: {real: [2.05, 2.14], sim: [2.09, 2.25]}
+  limits: >-
+    The station's ego and scene calibrations disagree by 1.6 cm on the mat plane, so a mean offset of
+    the real setups from the IC centre is not measurable; the spread is. The policy has no effect on
+    the setups.

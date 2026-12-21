@@ -1,0 +1,58 @@
+schema: raiden_sim.material/1
+name: teabag
+version: 6
+model: flex_volume
+status: fitted
+asset: teabag
+summary: >-
+  PlaceTeaBagInTeapot's tea bag as a soft pillow on 8 flex cells along the bag, so it bends and
+  settles in the teapot's infuser instead of standing in it as a strut under the lid. Used with
+  the task's object_contact (the teapot's contacts at friction 0.3 with the bag's own stiff
+  contact), which lets the bag slide down the infuser while it keeps friction 1.5 against the
+  fingers.
+params:
+  mass: 0.0023
+  young: 8.0e3
+  poisson: 0.1
+  damping: 0.2
+  yield: 0.1
+  cellcount: [8, 1, 1]
+  radius: 0.002
+  inset: 0.002
+  mass_axis_bias: 0.6
+  friction: [1.5, 0.005, 0.0001]
+  solref: [0.004, 1.0]
+  condim: 4
+basis:
+  mass: The bag, weighed (2.3 g).
+  young: >-
+    A tea-filled paper pouch: soft enough to bend over a finger, not so soft that it goes flat. A
+    stiffer bag (16 kPa) replayed worse.
+  poisson: Low, so a pinched bag thins rather than bulges.
+  damping: >-
+    Tea leaves and paper do not ring: with less damping the pouch's lattice nodes ring and the bag
+    rebounds off the plate and the teapot's rim.
+  yield: Past 10 percent strain a pinch or a fold stays, as in a paper pouch.
+  cellcount: >-
+    With 4 cells the bag stands diagonally in the 43 mm deep infuser and the lid rests on it; with 8
+    it bends and settles.
+  radius: The contact skin, 2 mm.
+  inset: The collision surface sits 2 mm inside the drawn shape, so the skin touches where the bag is drawn.
+  mass_axis_bias: >-
+    The real pouch is heavier where the leaves gather: the asset's +x end is the thick double chamber,
+    so node masses are weighted 1 + 0.6 u along +x (u = -1 .. 1), the total unchanged, and the bag
+    hangs that end down from a pinch.
+  friction: >-
+    The paper pouch on the Fin Ray's TPU and friction sheet, 1.5: it lifted and dropped the bag into
+    the pot in more of the operators' replays than 1.0.
+  solref: MuJoCo's default time constant, critically damped.
+  condim: Sliding and torsional friction (a finite contact patch).
+fit:
+  method: >-
+    The operators' teleop demos replayed on the simulated station calibrated as for each demo (the
+    arms following the recorded joints, the grippers the recorded commands), scoring each stage.
+  data: PlaceTeaBagInTeapot training demos 1-20.
+  objective: More of the operators' demos reach their stages (bag lifted, in the pot, lid lifted, lid seated).
+  result:
+    replay_20: {bag_lifted: 17, bag_inside: 11, lid_lifted: 15, lid_seated: 12}
+  limits: The 17 mm pillow is pinched across its body; no string or tag.

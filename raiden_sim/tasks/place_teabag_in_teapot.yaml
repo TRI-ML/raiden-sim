@@ -1,0 +1,44 @@
+schema: raiden_sim.task/1
+name: place_teabag_in_teapot
+description: >-
+  PlaceTeaBagInTeapot: the open tetsubin teapot in the middle, a tea bag on a plate on one side and
+  the teapot's lid on the other; drop the tea bag into the teapot with one arm and seat the lid with
+  the other. Initial conditions from the task's ID bank.
+station_tasks: [PlaceTeaBagInTeapot]
+station: yam_default
+robot: yam_pro_finray
+objects:
+  teapot: {asset: teapot, kind: rigid}
+  lid: {asset: teapot_lid, kind: rigid}
+  plate: {asset: plate_carlisle_light_blue, kind: rigid}
+  teabag: {asset: teabag, kind: deformable, material: teabag/v6}
+layout:
+  # The tea bag rests on its plate.
+  sampler: bank
+  bank: place_teabag_in_teapot_id
+  objects:
+    teapot: {kind: teapot}
+    lid: {kind: lid}
+    plate: {kind: plate}
+    teabag: {kind: teabag, support: plate}
+# Flex elasticity needs the discrete integrator.
+physics:
+  # The followers act about 60 ms after a command.
+  command_delay_s: 0.06
+  integrator: discrete
+  # Long enough for the tea bag to come to rest on its plate.
+  settle_s: 2.0
+  # The teapot's contacts take friction 0.3 (paper on cast iron) with the bag's stiff contact, so the
+  # bag slides down into the infuser instead of wedging under the lid; it keeps friction 1.5 against
+  # the fingers.
+  object_contact: {object: teapot, priority: 3, friction: 0.3, solref: [0.004, 1.0], solimp: [0.95, 0.99, 0.001]}
+# The station's gripper (see toast_bread.yaml).
+gripper:
+  drive: force_limited
+  squeeze_n: 50.0
+  max_speed: 4.6
+  stiffness: 10000.0
+  damping: 50.0
+  friction: 1.0
+  solref_timeconst: 0.005
+  solimp: 0.99

@@ -1,0 +1,30 @@
+schema: raiden_sim.task/1
+name: bike_rotor_tool_use
+description: >-
+  BikeRotorToolUse: the 27.5 inch wheel lying on the table and the dual-sided Crombie lockring
+  tool beside it; fit the tool to the rotor's lockring. The lockring's thread is not modelled.
+  Initial conditions from the task's ID bank.
+station_tasks: [BikeRotorToolUse]
+station: yam_default
+robot: yam_pro_finray
+objects:
+  wheel: {asset: bike_wheel, kind: rigid}
+  tool: {asset: crombie_tool, kind: rigid}
+layout:
+  sampler: bank
+  bank: bike_rotor_tool_use_id
+  objects:
+    wheel: {kind: wheel}
+    tool: {kind: tool}
+physics:
+  settle_s: 1.0
+# The station's gripper (see toast_bread.yaml).
+gripper:
+  drive: force_limited
+  squeeze_n: 50.0
+  max_speed: 4.6
+  stiffness: 10000.0
+  damping: 50.0
+  friction: 1.0
+  solref_timeconst: 0.005
+  solimp: 0.99

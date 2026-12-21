@@ -1,0 +1,32 @@
+schema: raiden_sim.material/1
+name: ceramic_mug
+version: 1
+model: rigid
+status: prior
+summary: >-
+  HangMugs' glazed mugs (mug_red, mug_white, mug_brown) with the bundle objects' contact fields
+  plus rolling friction, so a mug hung by its handle on the tree comes to rest instead of rolling
+  around its peg for ever.
+params:
+  mass: null
+  friction: [0.8, 0.004, 0.005]
+  solref: [0.02, 1.0]
+  solimp: [0.9, 0.95, 0.001]
+  condim: 6
+  priority: 0
+basis:
+  mass: The bundle objects' weighed masses (80.5-81.0 g).
+  friction: >-
+    Sliding 0.8 and torsional 0.004 as the bundle objects (glazed ceramic); rolling 0.005 m. Without
+    rolling friction a handle rolls around its peg undamped: a mug preset on a low peg still swings
+    at 35-77 mm/s after 4 s in half of the first ten ID configurations. Rolling 0.005 stops them all
+    within 2 s, still hung (0.001 stopped most; torsional friction alone, nothing).
+  condim: See friction (condim 6 adds the rolling and torsional terms).
+  solref: The bundle objects' (MuJoCo's default).
+  solimp: The bundle objects' (MuJoCo's default).
+  priority: The bundle objects' (0).
+fit:
+  method: >-
+    Settle check of the first ten HangMugs ID configurations on the simulated station calibrated as
+    for each configuration's demo, sweeping condim and rolling friction.
+  data: The HangMugs ID bank, configurations 1-10.

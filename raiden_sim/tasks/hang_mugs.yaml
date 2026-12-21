@@ -1,0 +1,40 @@
+schema: raiden_sim.task/1
+name: hang_mugs
+description: >-
+  Hang the red, white and brown mugs on the wooden mug tree.
+station_tasks: [HangMugs]
+station: yam_default
+robot: yam_pro_finray
+objects:
+  mug_tree: {asset: mug_tree, kind: rigid}
+  # The mugs roll on their pegs without rolling friction (ceramic_mug/v1).
+  mug_red: {asset: mug_red, kind: rigid, material: ceramic_mug/v1}
+  mug_white: {asset: mug_white, kind: rigid, material: ceramic_mug/v1}
+  mug_white_2: {asset: mug_white, kind: rigid, material: ceramic_mug/v1}
+  mug_brown: {asset: mug_brown, kind: rigid, material: ceramic_mug/v1}
+layout:
+  # Every configuration has red_1, white_1 and brown_1; some a second white mug (white_2), parked
+  # out of play where it is missing. Most start with one to three mugs already on a peg: those keep
+  # their fitted pose on the tree. (Seeded regions instead: tests/fixtures/hang_mugs_branch.yaml.)
+  sampler: bank
+  bank: hang_mugs_id
+  objects:
+    mug_tree: {kind: tree}
+    mug_red: {name: red_1, hangs_on: mug_tree}
+    mug_white: {name: white_1, hangs_on: mug_tree}
+    mug_white_2: {name: white_2, hangs_on: mug_tree, optional: true}
+    mug_brown: {name: brown_1, hangs_on: mug_tree}
+# The station's gripper (see toast_bread.yaml).
+gripper:
+  drive: force_limited
+  squeeze_n: 50.0
+  max_speed: 4.6
+  stiffness: 10000.0
+  damping: 50.0
+  friction: 1.0
+  solref_timeconst: 0.005
+  solimp: 0.99
+physics:
+  # The followers act about 60 ms after a command.
+  command_delay_s: 0.06
+  settle_s: 1.0

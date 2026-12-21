@@ -1,0 +1,17 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  lint-and-unit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install uv && uvx ruff@0.15.0 format --check . && uvx ruff@0.15.0 check .
+      # Task, layout and material checks need no simulator, assets or Raiden.
+      # mujoco: test_materials' grain-area checks import the placement module.
+      - run: pip install "numpy>=1.24" "scipy>=1.11" "pyyaml>=6.0" "mujoco==4.0.0"
+      # Every material a task uses must be locked (test_materials).
+      - run: python -m unittest tests.test_tasks tests.test_materials -v
+      - run: python tools/lock_materials.py --check

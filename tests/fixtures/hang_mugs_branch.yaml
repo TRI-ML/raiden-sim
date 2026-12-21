@@ -1,0 +1,59 @@
+schema: raiden_sim.task/1
+name: hang_mugs_branch
+description: >-
+  HangMugs as the simulation branch laid it out (seeded regions, three mugs on the table), so the
+  tests can pin the branch's scenes and physics; the hang_mugs task uses its IC bank.
+station: yam_default
+robot: yam_pro_finray
+objects:
+  mug_tree: {asset: mug_tree, kind: rigid}
+  mug_red: {asset: mug_red, kind: rigid}
+  mug_white: {asset: mug_white, kind: rigid}
+  mug_brown: {asset: mug_brown, kind: rigid}
+layout:
+  sampler: regions
+  # Convex hulls of the asset origins in 11 real initial scenes
+  # (report sha256 2f02713cc3f6d420...), left arm base frame.
+  frame: left_arm_base
+  clearance: 0.025
+  attempts: 256
+  regions:
+    tree:
+      - [0.351395799468, -0.256121220371]
+      - [0.367682104835, -0.300823830015]
+      - [0.389949825719, -0.323008141998]
+      - [0.408564024212, -0.328223501439]
+      - [0.426670487901, -0.231356425864]
+      - [0.369745058783, -0.217874975499]
+    cups:
+      - [0.194632629485, -0.418934478002]
+      - [0.210683662956, -0.464704218068]
+      - [0.27459983664, -0.631723137096]
+      - [0.407087660039, -0.655818215233]
+      - [0.473921663369, -0.538536108383]
+      - [0.487695168417, -0.513832451203]
+      - [0.5014033033, -0.00696287688969]
+      - [0.495615103811, 0.112195547443]
+      - [0.44835146845, 0.186450365008]
+      - [0.391907925362, 0.200670881775]
+      - [0.294644090346, 0.213505323125]
+  placements:
+    # Footprint radii enclose each complete mesh, handles and pegs included.
+    mug_tree: {region: tree, radius: 0.105, height: 0.0, yaw: 0}
+    mug_red: {region: cups, radius: 0.075, height: 0.002, yaw: uniform}
+    mug_white: {region: cups, radius: 0.075, height: 0.002, yaw: uniform}
+    mug_brown: {region: cups, radius: 0.075, height: 0.002, yaw: uniform}
+# The station's gripper (see raiden_sim/tasks/toast_bread.yaml).
+gripper:
+  drive: force_limited
+  squeeze_n: 50.0
+  max_speed: 4.6
+  stiffness: 10000.0
+  damping: 50.0
+  friction: 1.0
+  solref_timeconst: 0.005
+  solimp: 0.99
+physics:
+  # The followers act about 60 ms after a command.
+  command_delay_s: 0.06
+  settle_s: 1.0

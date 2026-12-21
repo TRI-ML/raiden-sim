@@ -1,0 +1,61 @@
+schema: raiden_sim.material/1
+name: coffee_spill
+version: 4
+model: spill_field
+status: fitted
+summary: >-
+  CleanUpSpill's coffee as a field on the mat, with the puddle the real evaluations pour: about
+  32 cm^2 (equivalent radius 3.2 cm, drawn each episode), elongated like the real ones, its centre
+  within about a centimetre of the IC's, and its volume the area times a coffee film.
+params:
+  cell: 0.004
+  extent: [0.59, 0.793]
+  volume_ml: [15.0, 35.0]
+  max_depth_mm: 2.0
+  absorb_per_s: 12.0
+  capacity_ml: 60.0
+  smear: 0.15
+  contact_gap: 0.008
+  clean_ml: 0.5
+  rgba: [0.16, 0.08, 0.03, 0.92]
+  grounds_share: 0.05
+  grounds_absorb_per_s: 2.0
+  wipe_speed: 0.03
+  rest_absorb_per_s: 0.005
+  visible_mm: 0.05
+  release_required: true
+  radius_lognormal: [0.0316, 0.185, 0.025, 0.045]
+  harmonics: [[2, 0.35], [3, 0.124], [4, 0.091], [5, 0.046]]
+  centre_jitter: 0.011
+  film_mm: [2.0, 3.0]
+basis:
+  volume_ml: Unused while film_mm is set (still drawn first, which keeps the random draws in order).
+  radius_lognormal: >-
+    The real puddles' equivalent radius sqrt(area / pi): median 3.16 cm, sigma of log 0.185 from the
+    quartiles (p5-p95 2.7-4.2 cm, areas 23-55 cm^2), clipped a little outside the real range.
+  harmonics: >-
+    Caps of uniform amplitudes on the outline r(theta) = R (1 + sum a_k cos(k theta + phi_k)), fit so
+    the measured a_k medians match the real 0.206 / 0.076 / 0.057 / 0.029 at k = 2-5 (real puddles
+    are elongated, major / minor 1.39 median).
+  centre_jitter: The real puddle's centroid sits 1.2 / 1.1 cm (sd, x / y) from the IC's spill centre.
+  film_mm: >-
+    Unmeasured: brewed coffee beads on the rubber mat to about 2 mm, a puddle's rim up to about 3 mm;
+    with the real areas this gives 4-15 ml (median about 8).
+fit:
+  method: >-
+    The IC frames (ego and scene cameras, as placed, before the rollout) of every rollout of a real
+    evaluation; coffee pixels in each camera put on the mat plane (2 mm grid), the scene registered
+    onto the ego and the two joined, holes filled. The same shape metrics on this file's outlines
+    (SpillField.reset, rasterised at 2 mm, 200 seeds on the ID bank) give the result below.
+  data: A CleanUpSpill ID evaluation on one station (10 ICs, 50 rollouts, 4 operators).
+  result:
+    r_eq_cm_p5_p25_p50_p75_p95: {real: [2.71, 2.88, 3.16, 3.69, 4.18], sim: [2.503, 2.801, 3.159, 3.607, 4.307]}
+    elongation_p5_p25_p50_p75_p95: {real: [1.06, 1.27, 1.39, 1.62, 1.94], sim: [1.042, 1.209, 1.398, 1.603, 1.834]}
+    harmonics_median_k2_k5: {real: [0.206, 0.076, 0.057, 0.029], sim: [0.212, 0.067, 0.054, 0.03]}
+    centroid_offset_sd_cm_x_y: {real: [1.18, 1.08], sim: [1.09, 1.03]}
+    volume_ml_p5_p50_p95: {sim: [4.404, 7.828, 15.278]}
+  limits: >-
+    31 of the 50 setups are one operator's (median 29 cm^2; another operator's 10 are about 54 cm^2),
+    so the fit leans on one style. The puddle under the tipped mug is not seen by either camera. The
+    station's ego and scene calibrations disagree by 2.2 cm on the mat plane, so a mean offset from the
+    IC centre is not measurable; the size and shape are. The volume is not measured.
