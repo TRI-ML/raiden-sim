@@ -51,6 +51,10 @@ line-length = 88
 
 [tool.uv]
 override-dependencies = ["mujoco==4.0.0"]
+# ruckig (Raiden -> i2rt) ships only an sdist that scikit-build-core >= 0.10
+# refuses to build. Raiden pins this too, but uv applies it only to the project
+# being installed, so raiden-sim needs its own copy.
+build-constraint-dependencies = ["scikit-build-core<0.10"]
 
 [tool.uv.sources]
 # Raiden 2.0 from its public repository, at the release tag.
