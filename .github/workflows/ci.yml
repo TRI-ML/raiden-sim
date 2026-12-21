@@ -25,8 +25,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      # Headless OpenGL (Mesa) for the rendering tests.
-      - run: sudo apt-get update && sudo apt-get install -y libegl1 libgl1-mesa-dri
+      # Headless rendering on a GPU-less runner: Mesa OpenGL (EGL) for MuJoCo,
+      # Mesa's software Vulkan (lavapipe) for Filament.
+      - run: sudo apt-get update && sudo apt-get install -y libegl1 libgl1-mesa-dri libvulkan1 mesa-vulkan-drivers
       - run: pip install uv
       - run: uv venv --python 3.11 .venv && uv pip install --python .venv/bin/python -e ".[viewer]"
       - run: .venv/bin/raiden-sim tasks
