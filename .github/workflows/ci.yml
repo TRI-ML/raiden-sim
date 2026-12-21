@@ -15,3 +15,22 @@ jobs:
       # Every material a task uses must be locked (test_materials).
       - run: python -m unittest tests.test_tasks tests.test_materials -v
       - run: python tools/lock_materials.py --check
+
+  install:
+    # A fresh install as the docs give it, with Raiden from its public tag and no
+    # cache, so a dependency that stops building (ruckig, 2026-12) fails here.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      # Headless OpenGL (Mesa) for the rendering tests.
+      - run: sudo apt-get update && sudo apt-get install -y libegl1 libgl1-mesa-dri
+      - run: pip install uv
+      - run: uv venv --python 3.11 .venv && uv pip install --python .venv/bin/python -e ".[viewer]"
+      - run: .venv/bin/raiden-sim tasks
+      # Tests that need the asset bundle skip; the rest run against the installed Raiden.
+      - run: .venv/bin/python -m unittest discover -s tests -t .
+        env:
+          MUJOCO_GL: egl
