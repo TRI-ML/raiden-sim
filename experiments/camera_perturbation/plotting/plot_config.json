@@ -1,0 +1,35 @@
+{
+  "complete": 1960,
+  "planned": 1960,
+  "report_updated": 1797828926.3523114,
+  "figure_timestamps": {
+    "0": 1797828926.3523114,
+    "100": 1797828926.3523114,
+    "200": 1797828926.3523114,
+    "300": 1797828926.3523114
+  },
+  "protocol": {
+    "tasks": [
+      "PlaceTeaBagInTeapot",
+      "SortUtensils",
+      "HangMugs",
+      "CleanUpSpill"
+    ],
+    "methods": [
+      "pi05",
+      "foundry",
+      "flexpi",
+      "cosmos3",
+      "aspire62_high",
+      "flexpi_rgb",
+      "aspire62_low"
+    ],
+    "radii_mm": [
+      100,
+      200,
+      300
+    ],
+    "n_per_task_per_arm": 35,
+    "n_per_policy_per_arm": 140
+  }
+}

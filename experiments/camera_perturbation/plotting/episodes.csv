@@ -1,0 +1,1961 @@
+method,policy,task,condition,seed,ic_id,assigned_radius_mm,progress,full_rubric,native_success,source_id
+pi05,π0.5,PlaceTeaBagInTeapot,iid,0,1,300,1.0,1,1,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,ood_camera,0,1,300,0.8,0,0,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,iid,1,2,200,0.6,0,0,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,ood_camera,1,2,200,0.8,0,0,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,iid,2,3,300,1.0,1,1,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,ood_camera,2,3,300,0.8,0,0,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,iid,3,4,200,0.8,0,0,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,ood_camera,3,4,200,0.4,0,0,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,iid,4,5,200,1.0,1,1,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,ood_camera,4,5,200,0.2,0,0,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,iid,5,6,300,0.6,0,0,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,ood_camera,5,6,300,0.8,0,0,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,iid,6,7,200,0.8,0,0,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,ood_camera,6,7,200,0.6,0,0,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,iid,7,8,200,1.0,1,1,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,ood_camera,7,8,200,0.8,0,0,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,iid,8,9,200,0.6,0,0,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,ood_camera,8,9,200,0.6,0,0,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,iid,9,10,200,0.8,0,0,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,ood_camera,9,10,200,0.6,0,0,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,iid,10,11,300,1.0,1,1,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,ood_camera,10,11,300,0.8,0,0,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,iid,11,12,100,1.0,1,1,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,ood_camera,11,12,100,0.8,0,0,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,iid,12,13,100,0.6,0,0,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,ood_camera,12,13,100,0.6,0,0,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,iid,13,14,200,1.0,1,1,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,ood_camera,13,14,200,0.8,0,0,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,iid,14,15,200,0.8,0,0,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,ood_camera,14,15,200,0.8,0,0,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,iid,15,16,300,1.0,1,1,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,ood_camera,15,16,300,0.8,0,0,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,iid,16,17,100,0.8,0,0,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,ood_camera,16,17,100,0.8,0,0,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,iid,17,18,300,1.0,1,1,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,ood_camera,17,18,300,0.4,0,0,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,iid,18,19,200,1.0,1,1,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,ood_camera,18,19,200,0.6,0,0,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,iid,19,20,200,1.0,1,1,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,ood_camera,19,20,200,1.0,1,1,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,iid,20,21,100,1.0,1,1,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,ood_camera,20,21,100,0.8,0,0,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,iid,21,22,100,1.0,1,1,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,ood_camera,21,22,100,0.8,0,0,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,iid,22,23,200,1.0,1,1,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,ood_camera,22,23,200,0.8,0,0,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,iid,23,24,100,0.8,0,0,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,ood_camera,23,24,100,0.8,0,0,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,iid,24,25,100,0.8,0,0,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,ood_camera,24,25,100,0.8,0,0,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,iid,25,26,300,0.6,0,0,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,ood_camera,25,26,300,1.0,1,1,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,iid,28,29,100,0.8,0,0,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,ood_camera,28,29,100,0.8,0,0,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,iid,29,30,300,0.8,0,0,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,ood_camera,29,30,300,0.6,0,0,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,iid,30,31,300,1.0,1,1,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,ood_camera,30,31,300,0.8,0,0,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,iid,33,34,100,1.0,1,1,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,ood_camera,33,34,100,0.6,0,0,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,iid,34,35,100,1.0,1,1,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,ood_camera,34,35,100,1.0,1,1,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,iid,43,44,100,1.0,1,1,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,ood_camera,43,44,100,1.0,1,1,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,iid,46,47,100,0.8,0,0,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,ood_camera,46,47,100,1.0,1,1,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,iid,47,48,300,1.0,1,1,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,ood_camera,47,48,300,0.8,0,0,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,iid,48,49,200,0.6,0,0,image_replacement
+pi05,π0.5,PlaceTeaBagInTeapot,ood_camera,48,49,200,0.8,0,0,image_replacement
+pi05,π0.5,SortUtensils,iid,2,3,100,0.5,0,0,historical_radius
+pi05,π0.5,SortUtensils,ood_camera,2,3,100,0.9167,0,0,historical_radius
+pi05,π0.5,SortUtensils,iid,3,4,300,0.25,0,0,historical_radius
+pi05,π0.5,SortUtensils,ood_camera,3,4,300,0.5417,0,0,historical_radius
+pi05,π0.5,SortUtensils,iid,5,6,100,0.6667,0,0,historical_radius
+pi05,π0.5,SortUtensils,ood_camera,5,6,100,0.8333,0,0,historical_radius
+pi05,π0.5,SortUtensils,iid,6,7,300,1.0,1,1,historical_radius
+pi05,π0.5,SortUtensils,ood_camera,6,7,300,0.6667,0,0,historical_radius
+pi05,π0.5,SortUtensils,iid,8,9,300,0.5556,0,0,historical_radius
+pi05,π0.5,SortUtensils,ood_camera,8,9,300,0.5,0,0,historical_radius
+pi05,π0.5,SortUtensils,iid,9,10,100,1.0,1,1,historical_radius
+pi05,π0.5,SortUtensils,ood_camera,9,10,100,0.8333,0,0,historical_radius
+pi05,π0.5,SortUtensils,iid,10,11,200,0.8333,0,1,historical_radius
+pi05,π0.5,SortUtensils,ood_camera,10,11,200,0.8333,0,0,historical_radius
+pi05,π0.5,SortUtensils,iid,11,12,300,0.8333,0,0,historical_radius
+pi05,π0.5,SortUtensils,ood_camera,11,12,300,0.8333,0,0,historical_radius
+pi05,π0.5,SortUtensils,iid,12,13,100,0.75,0,0,historical_radius
+pi05,π0.5,SortUtensils,ood_camera,12,13,100,0.3333,0,0,historical_radius
+pi05,π0.5,SortUtensils,iid,13,14,200,1.0,1,1,historical_radius
+pi05,π0.5,SortUtensils,ood_camera,13,14,200,0.3333,0,0,historical_radius
+pi05,π0.5,SortUtensils,iid,14,15,200,0.5833,0,0,historical_radius
+pi05,π0.5,SortUtensils,ood_camera,14,15,200,0.0833,0,0,historical_radius
+pi05,π0.5,SortUtensils,iid,16,17,100,0.8333,0,0,historical_radius
+pi05,π0.5,SortUtensils,ood_camera,16,17,100,0.6667,0,0,historical_radius
+pi05,π0.5,SortUtensils,iid,17,18,100,0.8333,0,1,historical_radius
+pi05,π0.5,SortUtensils,ood_camera,17,18,100,1.0,1,1,historical_radius
+pi05,π0.5,SortUtensils,iid,18,19,200,0.2083,0,0,historical_radius
+pi05,π0.5,SortUtensils,ood_camera,18,19,200,0.5,0,0,historical_radius
+pi05,π0.5,SortUtensils,iid,19,20,200,1.0,1,1,historical_radius
+pi05,π0.5,SortUtensils,ood_camera,19,20,200,0.3333,0,1,historical_radius
+pi05,π0.5,SortUtensils,iid,20,21,100,0.6111,0,0,historical_radius
+pi05,π0.5,SortUtensils,ood_camera,20,21,100,0.2778,0,0,historical_radius
+pi05,π0.5,SortUtensils,iid,21,22,300,0.1667,0,0,historical_radius
+pi05,π0.5,SortUtensils,ood_camera,21,22,300,0.6667,0,0,historical_radius
+pi05,π0.5,SortUtensils,iid,22,23,100,0.8333,0,1,historical_radius
+pi05,π0.5,SortUtensils,ood_camera,22,23,100,1.0,1,1,historical_radius
+pi05,π0.5,SortUtensils,iid,25,26,200,0.3333,0,0,historical_radius
+pi05,π0.5,SortUtensils,ood_camera,25,26,200,1.0,1,1,historical_radius
+pi05,π0.5,SortUtensils,iid,26,27,200,0.3333,0,0,historical_radius
+pi05,π0.5,SortUtensils,ood_camera,26,27,200,0.3333,0,0,historical_radius
+pi05,π0.5,SortUtensils,iid,27,28,100,0.8333,0,0,historical_radius
+pi05,π0.5,SortUtensils,ood_camera,27,28,100,0.2778,0,0,historical_radius
+pi05,π0.5,SortUtensils,iid,29,30,300,0.6667,0,0,historical_radius
+pi05,π0.5,SortUtensils,ood_camera,29,30,300,0.0,0,0,historical_radius
+pi05,π0.5,SortUtensils,iid,31,32,300,0.3333,0,0,historical_radius
+pi05,π0.5,SortUtensils,ood_camera,31,32,300,0.3333,0,0,historical_radius
+pi05,π0.5,SortUtensils,iid,32,33,300,0.8333,0,0,historical_radius
+pi05,π0.5,SortUtensils,ood_camera,32,33,300,0.9167,0,0,historical_radius
+pi05,π0.5,SortUtensils,iid,34,35,200,1.0,1,1,historical_radius
+pi05,π0.5,SortUtensils,ood_camera,34,35,200,1.0,1,1,historical_radius
+pi05,π0.5,SortUtensils,iid,35,36,200,0.5,0,0,image_cohort_extension
+pi05,π0.5,SortUtensils,ood_camera,35,36,200,0.9167,0,1,image_cohort_extension
+pi05,π0.5,SortUtensils,iid,36,37,300,0.1111,0,0,image_cohort_extension
+pi05,π0.5,SortUtensils,ood_camera,36,37,300,0.3889,0,0,image_cohort_extension
+pi05,π0.5,SortUtensils,iid,41,42,100,0.3333,0,0,image_cohort_extension
+pi05,π0.5,SortUtensils,ood_camera,41,42,100,0.3333,0,0,image_cohort_extension
+pi05,π0.5,SortUtensils,iid,42,43,100,1.0,1,1,image_cohort_extension
+pi05,π0.5,SortUtensils,ood_camera,42,43,100,0.8333,0,0,image_cohort_extension
+pi05,π0.5,SortUtensils,iid,43,44,200,1.0,1,1,image_cohort_extension
+pi05,π0.5,SortUtensils,ood_camera,43,44,200,0.9167,0,0,image_cohort_extension
+pi05,π0.5,SortUtensils,iid,44,45,200,1.0,1,1,image_cohort_extension
+pi05,π0.5,SortUtensils,ood_camera,44,45,200,1.0,1,1,image_cohort_extension
+pi05,π0.5,SortUtensils,iid,45,46,100,0.6667,0,0,image_cohort_extension
+pi05,π0.5,SortUtensils,ood_camera,45,46,100,0.6667,0,0,image_cohort_extension
+pi05,π0.5,SortUtensils,iid,46,47,300,0.8333,0,0,image_cohort_extension
+pi05,π0.5,SortUtensils,ood_camera,46,47,300,0.8333,0,0,image_cohort_extension
+pi05,π0.5,SortUtensils,iid,47,48,100,0.8333,0,0,image_cohort_extension
+pi05,π0.5,SortUtensils,ood_camera,47,48,100,0.8333,0,0,image_cohort_extension
+pi05,π0.5,SortUtensils,iid,49,50,300,0.7778,0,0,image_cohort_extension
+pi05,π0.5,SortUtensils,ood_camera,49,50,300,0.6667,0,0,image_cohort_extension
+pi05,π0.5,HangMugs,iid,0,1,100,0.3333,0,0,historical_radius
+pi05,π0.5,HangMugs,ood_camera,0,1,100,0.3333,0,0,historical_radius
+pi05,π0.5,HangMugs,iid,1,2,200,0.6667,0,0,historical_radius
+pi05,π0.5,HangMugs,ood_camera,1,2,200,0.6667,0,0,historical_radius
+pi05,π0.5,HangMugs,iid,2,3,100,0.6667,0,0,historical_radius
+pi05,π0.5,HangMugs,ood_camera,2,3,100,0.6667,0,0,historical_radius
+pi05,π0.5,HangMugs,iid,3,4,300,0.6667,0,0,historical_radius
+pi05,π0.5,HangMugs,ood_camera,3,4,300,0.6667,0,0,historical_radius
+pi05,π0.5,HangMugs,iid,4,5,200,0.6667,0,0,historical_radius
+pi05,π0.5,HangMugs,ood_camera,4,5,200,0.6667,0,0,historical_radius
+pi05,π0.5,HangMugs,iid,5,6,100,0.6667,0,0,historical_radius
+pi05,π0.5,HangMugs,ood_camera,5,6,100,0.6667,0,0,historical_radius
+pi05,π0.5,HangMugs,iid,6,7,200,0.6667,0,0,historical_radius
+pi05,π0.5,HangMugs,ood_camera,6,7,200,0.6667,0,0,historical_radius
+pi05,π0.5,HangMugs,iid,7,8,300,0.6667,0,0,historical_radius
+pi05,π0.5,HangMugs,ood_camera,7,8,300,0.6667,0,0,historical_radius
+pi05,π0.5,HangMugs,iid,8,9,100,0.6667,0,0,historical_radius
+pi05,π0.5,HangMugs,ood_camera,8,9,100,0.6667,0,0,historical_radius
+pi05,π0.5,HangMugs,iid,9,10,300,0.6667,0,0,historical_radius
+pi05,π0.5,HangMugs,ood_camera,9,10,300,0.6667,0,0,historical_radius
+pi05,π0.5,HangMugs,iid,10,11,200,0.7778,0,0,historical_radius
+pi05,π0.5,HangMugs,ood_camera,10,11,200,0.6667,0,0,historical_radius
+pi05,π0.5,HangMugs,iid,11,12,200,0.6667,0,0,historical_radius
+pi05,π0.5,HangMugs,ood_camera,11,12,200,0.8333,0,0,historical_radius
+pi05,π0.5,HangMugs,iid,12,13,100,0.6667,0,0,historical_radius
+pi05,π0.5,HangMugs,ood_camera,12,13,100,0.6667,0,0,historical_radius
+pi05,π0.5,HangMugs,iid,13,14,300,0.5,0,0,historical_radius
+pi05,π0.5,HangMugs,ood_camera,13,14,300,0.1667,0,0,historical_radius
+pi05,π0.5,HangMugs,iid,14,15,300,0.6667,0,0,historical_radius
+pi05,π0.5,HangMugs,ood_camera,14,15,300,0.6667,0,0,historical_radius
+pi05,π0.5,HangMugs,iid,15,16,200,0.8333,0,0,historical_radius
+pi05,π0.5,HangMugs,ood_camera,15,16,200,0.5,0,0,historical_radius
+pi05,π0.5,HangMugs,iid,16,17,200,0.6667,0,0,historical_radius
+pi05,π0.5,HangMugs,ood_camera,16,17,200,0.6667,0,0,historical_radius
+pi05,π0.5,HangMugs,iid,17,18,300,0.3333,0,0,historical_radius
+pi05,π0.5,HangMugs,ood_camera,17,18,300,0.4444,0,0,historical_radius
+pi05,π0.5,HangMugs,iid,18,19,200,0.8333,0,0,historical_radius
+pi05,π0.5,HangMugs,ood_camera,18,19,200,0.5,0,0,historical_radius
+pi05,π0.5,HangMugs,iid,19,20,100,0.4444,0,0,historical_radius
+pi05,π0.5,HangMugs,ood_camera,19,20,100,0.6667,0,0,historical_radius
+pi05,π0.5,HangMugs,iid,20,21,300,0.6667,0,0,historical_radius
+pi05,π0.5,HangMugs,ood_camera,20,21,300,0.0,0,0,historical_radius
+pi05,π0.5,HangMugs,iid,21,22,100,0.6667,0,0,historical_radius
+pi05,π0.5,HangMugs,ood_camera,21,22,100,0.6667,0,0,historical_radius
+pi05,π0.5,HangMugs,iid,22,23,100,0.7778,0,0,historical_radius
+pi05,π0.5,HangMugs,ood_camera,22,23,100,0.6667,0,0,historical_radius
+pi05,π0.5,HangMugs,iid,23,24,300,0.6667,0,0,historical_radius
+pi05,π0.5,HangMugs,ood_camera,23,24,300,0.6667,0,0,historical_radius
+pi05,π0.5,HangMugs,iid,24,25,200,0.6667,0,0,historical_radius
+pi05,π0.5,HangMugs,ood_camera,24,25,200,0.3333,0,0,historical_radius
+pi05,π0.5,HangMugs,iid,25,26,100,0.6667,0,0,historical_radius
+pi05,π0.5,HangMugs,ood_camera,25,26,100,0.6667,0,0,historical_radius
+pi05,π0.5,HangMugs,iid,27,28,300,0.6667,0,0,historical_radius
+pi05,π0.5,HangMugs,ood_camera,27,28,300,0.5,0,0,historical_radius
+pi05,π0.5,HangMugs,iid,32,33,200,0.6667,0,0,historical_radius
+pi05,π0.5,HangMugs,ood_camera,32,33,200,0.6667,0,0,historical_radius
+pi05,π0.5,HangMugs,iid,34,35,200,0.6667,0,0,historical_radius
+pi05,π0.5,HangMugs,ood_camera,34,35,200,0.2222,0,0,historical_radius
+pi05,π0.5,HangMugs,iid,35,36,200,0.6667,0,0,image_cohort_extension
+pi05,π0.5,HangMugs,ood_camera,35,36,200,0.3333,0,0,image_cohort_extension
+pi05,π0.5,HangMugs,iid,36,37,200,0.6667,0,0,image_cohort_extension
+pi05,π0.5,HangMugs,ood_camera,36,37,200,0.6667,0,0,image_cohort_extension
+pi05,π0.5,HangMugs,iid,38,39,300,0.6667,0,0,image_cohort_extension
+pi05,π0.5,HangMugs,ood_camera,38,39,300,0.3333,0,0,image_cohort_extension
+pi05,π0.5,HangMugs,iid,39,40,300,0.6667,0,0,image_cohort_extension
+pi05,π0.5,HangMugs,ood_camera,39,40,300,0.6667,0,0,image_cohort_extension
+pi05,π0.5,HangMugs,iid,44,45,100,0.8333,0,0,image_cohort_extension
+pi05,π0.5,HangMugs,ood_camera,44,45,100,0.8333,0,0,image_cohort_extension
+pi05,π0.5,HangMugs,iid,46,47,100,0.6667,0,0,image_cohort_extension
+pi05,π0.5,HangMugs,ood_camera,46,47,100,0.6667,0,0,image_cohort_extension
+pi05,π0.5,CleanUpSpill,iid,1,2,100,0.8,0,0,historical_radius
+pi05,π0.5,CleanUpSpill,ood_camera,1,2,100,0.8,0,0,historical_radius
+pi05,π0.5,CleanUpSpill,iid,3,4,300,0.8,0,0,historical_radius
+pi05,π0.5,CleanUpSpill,ood_camera,3,4,300,0.8,0,0,historical_radius
+pi05,π0.5,CleanUpSpill,iid,4,5,200,0.8,0,0,historical_radius
+pi05,π0.5,CleanUpSpill,ood_camera,4,5,200,0.8,0,0,historical_radius
+pi05,π0.5,CleanUpSpill,iid,5,6,300,0.8,0,0,historical_radius
+pi05,π0.5,CleanUpSpill,ood_camera,5,6,300,0.8,0,0,historical_radius
+pi05,π0.5,CleanUpSpill,iid,8,9,100,1.0,1,1,historical_radius
+pi05,π0.5,CleanUpSpill,ood_camera,8,9,100,1.0,1,1,historical_radius
+pi05,π0.5,CleanUpSpill,iid,9,10,100,0.8,0,0,historical_radius
+pi05,π0.5,CleanUpSpill,ood_camera,9,10,100,0.8,0,0,historical_radius
+pi05,π0.5,CleanUpSpill,iid,10,11,300,1.0,1,1,historical_radius
+pi05,π0.5,CleanUpSpill,ood_camera,10,11,300,1.0,1,1,historical_radius
+pi05,π0.5,CleanUpSpill,iid,11,12,300,0.8,0,0,historical_radius
+pi05,π0.5,CleanUpSpill,ood_camera,11,12,300,0.8,0,0,historical_radius
+pi05,π0.5,CleanUpSpill,iid,12,13,200,0.8,0,0,historical_radius
+pi05,π0.5,CleanUpSpill,ood_camera,12,13,200,0.8,0,0,historical_radius
+pi05,π0.5,CleanUpSpill,iid,15,16,300,0.8,0,0,historical_radius
+pi05,π0.5,CleanUpSpill,ood_camera,15,16,300,0.8,0,0,historical_radius
+pi05,π0.5,CleanUpSpill,iid,16,17,200,0.8,0,0,historical_radius
+pi05,π0.5,CleanUpSpill,ood_camera,16,17,200,0.8,0,0,historical_radius
+pi05,π0.5,CleanUpSpill,iid,17,18,200,0.8,0,0,historical_radius
+pi05,π0.5,CleanUpSpill,ood_camera,17,18,200,0.6,0,0,historical_radius
+pi05,π0.5,CleanUpSpill,iid,18,19,100,0.8,0,0,historical_radius
+pi05,π0.5,CleanUpSpill,ood_camera,18,19,100,0.8,0,0,historical_radius
+pi05,π0.5,CleanUpSpill,iid,21,22,100,0.6,0,0,historical_radius
+pi05,π0.5,CleanUpSpill,ood_camera,21,22,100,0.8,0,0,historical_radius
+pi05,π0.5,CleanUpSpill,iid,22,23,300,0.8,0,0,historical_radius
+pi05,π0.5,CleanUpSpill,ood_camera,22,23,300,0.8,0,0,historical_radius
+pi05,π0.5,CleanUpSpill,iid,23,24,100,0.8,0,0,historical_radius
+pi05,π0.5,CleanUpSpill,ood_camera,23,24,100,0.8,0,0,historical_radius
+pi05,π0.5,CleanUpSpill,iid,25,26,100,0.8,0,0,historical_radius
+pi05,π0.5,CleanUpSpill,ood_camera,25,26,100,0.8,0,0,historical_radius
+pi05,π0.5,CleanUpSpill,iid,27,28,200,0.8,0,0,historical_radius
+pi05,π0.5,CleanUpSpill,ood_camera,27,28,200,0.8,0,0,historical_radius
+pi05,π0.5,CleanUpSpill,iid,28,29,300,0.8,0,0,historical_radius
+pi05,π0.5,CleanUpSpill,ood_camera,28,29,300,0.8,0,0,historical_radius
+pi05,π0.5,CleanUpSpill,iid,29,30,100,0.8,0,0,historical_radius
+pi05,π0.5,CleanUpSpill,ood_camera,29,30,100,0.8,0,0,historical_radius
+pi05,π0.5,CleanUpSpill,iid,30,31,100,1.0,1,1,historical_radius
+pi05,π0.5,CleanUpSpill,ood_camera,30,31,100,1.0,1,1,historical_radius
+pi05,π0.5,CleanUpSpill,iid,32,33,100,1.0,1,1,historical_radius
+pi05,π0.5,CleanUpSpill,ood_camera,32,33,100,1.0,1,1,historical_radius
+pi05,π0.5,CleanUpSpill,iid,33,34,300,0.8,0,0,historical_radius
+pi05,π0.5,CleanUpSpill,ood_camera,33,34,300,0.8,0,0,historical_radius
+pi05,π0.5,CleanUpSpill,iid,34,35,300,0.8,0,0,historical_radius
+pi05,π0.5,CleanUpSpill,ood_camera,34,35,300,0.8,0,0,historical_radius
+pi05,π0.5,CleanUpSpill,iid,36,37,100,0.8,0,0,image_cohort_extension
+pi05,π0.5,CleanUpSpill,ood_camera,36,37,100,0.8,0,0,image_cohort_extension
+pi05,π0.5,CleanUpSpill,iid,37,38,100,0.8,0,0,image_cohort_extension
+pi05,π0.5,CleanUpSpill,ood_camera,37,38,100,0.8,0,0,image_cohort_extension
+pi05,π0.5,CleanUpSpill,iid,38,39,200,0.8,0,0,image_cohort_extension
+pi05,π0.5,CleanUpSpill,ood_camera,38,39,200,0.8,0,0,image_cohort_extension
+pi05,π0.5,CleanUpSpill,iid,39,40,200,0.8,0,0,image_cohort_extension
+pi05,π0.5,CleanUpSpill,ood_camera,39,40,200,0.8,0,0,image_cohort_extension
+pi05,π0.5,CleanUpSpill,iid,42,43,300,1.0,1,1,image_cohort_extension
+pi05,π0.5,CleanUpSpill,ood_camera,42,43,300,1.0,1,1,image_cohort_extension
+pi05,π0.5,CleanUpSpill,iid,43,44,300,0.8,0,0,image_cohort_extension
+pi05,π0.5,CleanUpSpill,ood_camera,43,44,300,1.0,1,1,image_cohort_extension
+pi05,π0.5,CleanUpSpill,iid,44,45,300,1.0,1,1,image_cohort_extension
+pi05,π0.5,CleanUpSpill,ood_camera,44,45,300,0.8,0,0,image_cohort_extension
+pi05,π0.5,CleanUpSpill,iid,45,46,300,0.8,0,0,image_cohort_extension
+pi05,π0.5,CleanUpSpill,ood_camera,45,46,300,0.8,0,0,image_cohort_extension
+pi05,π0.5,CleanUpSpill,iid,46,47,200,0.6,0,0,image_cohort_extension
+pi05,π0.5,CleanUpSpill,ood_camera,46,47,200,0.8,0,0,image_cohort_extension
+pi05,π0.5,CleanUpSpill,iid,48,49,100,0.8,0,0,image_cohort_extension
+pi05,π0.5,CleanUpSpill,ood_camera,48,49,100,0.8,0,0,image_cohort_extension
+pi05,π0.5,CleanUpSpill,iid,49,50,200,0.8,0,0,image_cohort_extension
+pi05,π0.5,CleanUpSpill,ood_camera,49,50,200,0.8,0,0,image_cohort_extension
+foundry,Foundry,PlaceTeaBagInTeapot,iid,0,1,300,0.0,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,ood_camera,0,1,300,0.0,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,iid,1,2,200,0.6,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,ood_camera,1,2,200,0.6,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,iid,2,3,300,0.8,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,ood_camera,2,3,300,0.2,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,iid,3,4,200,0.6,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,ood_camera,3,4,200,0.2,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,iid,4,5,200,0.6,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,ood_camera,4,5,200,0.8,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,iid,5,6,300,0.4,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,ood_camera,5,6,300,0.0,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,iid,6,7,200,0.4,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,ood_camera,6,7,200,0.2,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,iid,7,8,200,0.6,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,ood_camera,7,8,200,0.4,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,iid,8,9,200,0.4,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,ood_camera,8,9,200,0.2,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,iid,9,10,200,0.6,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,ood_camera,9,10,200,0.4,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,iid,10,11,300,0.2,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,ood_camera,10,11,300,0.2,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,iid,11,12,100,0.8,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,ood_camera,11,12,100,0.6,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,iid,12,13,100,0.6,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,ood_camera,12,13,100,0.2,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,iid,13,14,200,0.2,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,ood_camera,13,14,200,0.0,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,iid,14,15,200,0.8,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,ood_camera,14,15,200,0.2,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,iid,15,16,300,0.2,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,ood_camera,15,16,300,0.2,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,iid,16,17,100,0.6,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,ood_camera,16,17,100,1.0,1,1,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,iid,17,18,300,0.4,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,ood_camera,17,18,300,0.0,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,iid,18,19,200,0.8,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,ood_camera,18,19,200,0.2,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,iid,19,20,200,0.8,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,ood_camera,19,20,200,0.2,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,iid,20,21,100,0.4,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,ood_camera,20,21,100,0.2,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,iid,21,22,100,0.2,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,ood_camera,21,22,100,0.6,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,iid,22,23,200,0.8,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,ood_camera,22,23,200,0.2,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,iid,23,24,100,0.8,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,ood_camera,23,24,100,0.4,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,iid,24,25,100,0.6,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,ood_camera,24,25,100,0.2,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,iid,25,26,300,0.2,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,ood_camera,25,26,300,0.4,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,iid,28,29,100,0.6,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,ood_camera,28,29,100,0.4,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,iid,29,30,300,1.0,1,1,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,ood_camera,29,30,300,0.2,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,iid,30,31,300,0.8,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,ood_camera,30,31,300,0.2,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,iid,33,34,100,0.6,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,ood_camera,33,34,100,0.2,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,iid,34,35,100,0.8,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,ood_camera,34,35,100,0.6,0,0,historical_radius
+foundry,Foundry,PlaceTeaBagInTeapot,iid,43,44,100,0.4,0,0,image_cohort_extension
+foundry,Foundry,PlaceTeaBagInTeapot,ood_camera,43,44,100,0.6,0,0,image_cohort_extension
+foundry,Foundry,PlaceTeaBagInTeapot,iid,46,47,100,0.2,0,0,image_cohort_extension
+foundry,Foundry,PlaceTeaBagInTeapot,ood_camera,46,47,100,0.0,0,0,image_cohort_extension
+foundry,Foundry,PlaceTeaBagInTeapot,iid,47,48,300,0.0,0,0,image_cohort_extension
+foundry,Foundry,PlaceTeaBagInTeapot,ood_camera,47,48,300,0.0,0,0,image_cohort_extension
+foundry,Foundry,PlaceTeaBagInTeapot,iid,48,49,200,0.8,0,0,image_cohort_extension
+foundry,Foundry,PlaceTeaBagInTeapot,ood_camera,48,49,200,0.4,0,0,image_cohort_extension
+foundry,Foundry,SortUtensils,iid,2,3,100,0.0833,0,0,historical_radius
+foundry,Foundry,SortUtensils,ood_camera,2,3,100,0.0833,0,0,historical_radius
+foundry,Foundry,SortUtensils,iid,3,4,300,0.25,0,0,historical_radius
+foundry,Foundry,SortUtensils,ood_camera,3,4,300,0.0,0,0,historical_radius
+foundry,Foundry,SortUtensils,iid,5,6,100,0.0,0,0,historical_radius
+foundry,Foundry,SortUtensils,ood_camera,5,6,100,0.1667,0,0,historical_radius
+foundry,Foundry,SortUtensils,iid,6,7,300,0.0,0,0,historical_radius
+foundry,Foundry,SortUtensils,ood_camera,6,7,300,0.0,0,0,historical_radius
+foundry,Foundry,SortUtensils,iid,8,9,300,0.0556,0,0,historical_radius
+foundry,Foundry,SortUtensils,ood_camera,8,9,300,0.0,0,0,historical_radius
+foundry,Foundry,SortUtensils,iid,9,10,100,0.0,0,0,historical_radius
+foundry,Foundry,SortUtensils,ood_camera,9,10,100,0.0,0,0,historical_radius
+foundry,Foundry,SortUtensils,iid,10,11,200,0.0,0,0,historical_radius
+foundry,Foundry,SortUtensils,ood_camera,10,11,200,0.0,0,0,historical_radius
+foundry,Foundry,SortUtensils,iid,11,12,300,0.5,0,0,historical_radius
+foundry,Foundry,SortUtensils,ood_camera,11,12,300,0.1667,0,0,historical_radius
+foundry,Foundry,SortUtensils,iid,12,13,100,0.0,0,0,historical_radius
+foundry,Foundry,SortUtensils,ood_camera,12,13,100,0.0,0,0,historical_radius
+foundry,Foundry,SortUtensils,iid,13,14,200,0.0,0,0,historical_radius
+foundry,Foundry,SortUtensils,ood_camera,13,14,200,0.0,0,0,historical_radius
+foundry,Foundry,SortUtensils,iid,14,15,200,0.1667,0,0,historical_radius
+foundry,Foundry,SortUtensils,ood_camera,14,15,200,0.0,0,0,historical_radius
+foundry,Foundry,SortUtensils,iid,16,17,100,0.3333,0,0,historical_radius
+foundry,Foundry,SortUtensils,ood_camera,16,17,100,0.0,0,0,historical_radius
+foundry,Foundry,SortUtensils,iid,17,18,100,0.0,0,0,historical_radius
+foundry,Foundry,SortUtensils,ood_camera,17,18,100,0.1667,0,0,historical_radius
+foundry,Foundry,SortUtensils,iid,18,19,200,0.0833,0,0,historical_radius
+foundry,Foundry,SortUtensils,ood_camera,18,19,200,0.0417,0,0,historical_radius
+foundry,Foundry,SortUtensils,iid,19,20,200,0.0,0,0,historical_radius
+foundry,Foundry,SortUtensils,ood_camera,19,20,200,0.0,0,0,historical_radius
+foundry,Foundry,SortUtensils,iid,20,21,100,0.0,0,0,historical_radius
+foundry,Foundry,SortUtensils,ood_camera,20,21,100,0.0,0,0,historical_radius
+foundry,Foundry,SortUtensils,iid,21,22,300,0.0,0,0,historical_radius
+foundry,Foundry,SortUtensils,ood_camera,21,22,300,0.0,0,0,historical_radius
+foundry,Foundry,SortUtensils,iid,22,23,100,0.0,0,0,historical_radius
+foundry,Foundry,SortUtensils,ood_camera,22,23,100,0.0,0,0,historical_radius
+foundry,Foundry,SortUtensils,iid,25,26,200,0.0,0,0,historical_radius
+foundry,Foundry,SortUtensils,ood_camera,25,26,200,1.0,1,1,historical_radius
+foundry,Foundry,SortUtensils,iid,26,27,200,0.0,0,0,historical_radius
+foundry,Foundry,SortUtensils,ood_camera,26,27,200,0.0,0,0,historical_radius
+foundry,Foundry,SortUtensils,iid,27,28,100,0.2222,0,0,historical_radius
+foundry,Foundry,SortUtensils,ood_camera,27,28,100,0.3889,0,0,historical_radius
+foundry,Foundry,SortUtensils,iid,29,30,300,0.0,0,0,historical_radius
+foundry,Foundry,SortUtensils,ood_camera,29,30,300,0.0,0,0,historical_radius
+foundry,Foundry,SortUtensils,iid,31,32,300,0.0,0,0,historical_radius
+foundry,Foundry,SortUtensils,ood_camera,31,32,300,0.0,0,0,historical_radius
+foundry,Foundry,SortUtensils,iid,32,33,300,0.0833,0,0,historical_radius
+foundry,Foundry,SortUtensils,ood_camera,32,33,300,0.1667,0,0,historical_radius
+foundry,Foundry,SortUtensils,iid,34,35,200,0.0,0,0,historical_radius
+foundry,Foundry,SortUtensils,ood_camera,34,35,200,0.0,0,0,historical_radius
+foundry,Foundry,SortUtensils,iid,35,36,200,0.0833,0,0,image_cohort_extension
+foundry,Foundry,SortUtensils,ood_camera,35,36,200,0.0,0,0,image_cohort_extension
+foundry,Foundry,SortUtensils,iid,36,37,300,0.1111,0,0,image_cohort_extension
+foundry,Foundry,SortUtensils,ood_camera,36,37,300,0.0,0,0,image_cohort_extension
+foundry,Foundry,SortUtensils,iid,41,42,100,0.1667,0,0,image_cohort_extension
+foundry,Foundry,SortUtensils,ood_camera,41,42,100,0.0,0,0,image_cohort_extension
+foundry,Foundry,SortUtensils,iid,42,43,100,0.3333,0,0,image_cohort_extension
+foundry,Foundry,SortUtensils,ood_camera,42,43,100,0.3333,0,0,image_cohort_extension
+foundry,Foundry,SortUtensils,iid,43,44,200,0.0,0,0,image_cohort_extension
+foundry,Foundry,SortUtensils,ood_camera,43,44,200,0.0,0,0,image_cohort_extension
+foundry,Foundry,SortUtensils,iid,44,45,200,0.6667,0,0,image_cohort_extension
+foundry,Foundry,SortUtensils,ood_camera,44,45,200,0.0,0,0,image_cohort_extension
+foundry,Foundry,SortUtensils,iid,45,46,100,0.3333,0,0,image_cohort_extension
+foundry,Foundry,SortUtensils,ood_camera,45,46,100,0.4167,0,0,image_cohort_extension
+foundry,Foundry,SortUtensils,iid,46,47,300,0.0,0,0,image_cohort_extension
+foundry,Foundry,SortUtensils,ood_camera,46,47,300,0.0,0,0,image_cohort_extension
+foundry,Foundry,SortUtensils,iid,47,48,100,0.0,0,0,image_cohort_extension
+foundry,Foundry,SortUtensils,ood_camera,47,48,100,0.0,0,0,image_cohort_extension
+foundry,Foundry,SortUtensils,iid,49,50,300,0.1667,0,0,image_cohort_extension
+foundry,Foundry,SortUtensils,ood_camera,49,50,300,0.1111,0,0,image_cohort_extension
+foundry,Foundry,HangMugs,iid,0,1,100,0.6667,0,0,historical_radius
+foundry,Foundry,HangMugs,ood_camera,0,1,100,0.3333,0,0,historical_radius
+foundry,Foundry,HangMugs,iid,1,2,200,0.3333,0,0,historical_radius
+foundry,Foundry,HangMugs,ood_camera,1,2,200,0.0,0,0,historical_radius
+foundry,Foundry,HangMugs,iid,2,3,100,0.0,0,0,historical_radius
+foundry,Foundry,HangMugs,ood_camera,2,3,100,0.0,0,0,historical_radius
+foundry,Foundry,HangMugs,iid,3,4,300,0.6667,0,0,historical_radius
+foundry,Foundry,HangMugs,ood_camera,3,4,300,0.3333,0,0,historical_radius
+foundry,Foundry,HangMugs,iid,4,5,200,0.3333,0,0,historical_radius
+foundry,Foundry,HangMugs,ood_camera,4,5,200,0.6667,0,0,historical_radius
+foundry,Foundry,HangMugs,iid,5,6,100,0.3333,0,0,historical_radius
+foundry,Foundry,HangMugs,ood_camera,5,6,100,0.0,0,0,historical_radius
+foundry,Foundry,HangMugs,iid,6,7,200,0.6667,0,0,historical_radius
+foundry,Foundry,HangMugs,ood_camera,6,7,200,0.6667,0,0,historical_radius
+foundry,Foundry,HangMugs,iid,7,8,300,0.6667,0,0,historical_radius
+foundry,Foundry,HangMugs,ood_camera,7,8,300,0.0,0,0,historical_radius
+foundry,Foundry,HangMugs,iid,8,9,100,0.6667,0,0,historical_radius
+foundry,Foundry,HangMugs,ood_camera,8,9,100,0.3333,0,0,historical_radius
+foundry,Foundry,HangMugs,iid,9,10,300,0.0,0,0,historical_radius
+foundry,Foundry,HangMugs,ood_camera,9,10,300,0.0,0,0,historical_radius
+foundry,Foundry,HangMugs,iid,10,11,200,0.2222,0,0,historical_radius
+foundry,Foundry,HangMugs,ood_camera,10,11,200,0.0,0,0,historical_radius
+foundry,Foundry,HangMugs,iid,11,12,200,0.1667,0,0,historical_radius
+foundry,Foundry,HangMugs,ood_camera,11,12,200,0.1667,0,0,historical_radius
+foundry,Foundry,HangMugs,iid,12,13,100,0.0,0,0,historical_radius
+foundry,Foundry,HangMugs,ood_camera,12,13,100,0.6667,0,0,historical_radius
+foundry,Foundry,HangMugs,iid,13,14,300,0.3333,0,0,historical_radius
+foundry,Foundry,HangMugs,ood_camera,13,14,300,0.0,0,0,historical_radius
+foundry,Foundry,HangMugs,iid,14,15,300,0.6667,0,0,historical_radius
+foundry,Foundry,HangMugs,ood_camera,14,15,300,0.6667,0,0,historical_radius
+foundry,Foundry,HangMugs,iid,15,16,200,0.5,0,0,historical_radius
+foundry,Foundry,HangMugs,ood_camera,15,16,200,0.3333,0,0,historical_radius
+foundry,Foundry,HangMugs,iid,16,17,200,0.0,0,0,historical_radius
+foundry,Foundry,HangMugs,ood_camera,16,17,200,0.0,0,0,historical_radius
+foundry,Foundry,HangMugs,iid,17,18,300,0.2222,0,0,historical_radius
+foundry,Foundry,HangMugs,ood_camera,17,18,300,0.1111,0,0,historical_radius
+foundry,Foundry,HangMugs,iid,18,19,200,0.0,0,0,historical_radius
+foundry,Foundry,HangMugs,ood_camera,18,19,200,0.0,0,0,historical_radius
+foundry,Foundry,HangMugs,iid,19,20,100,0.1111,0,0,historical_radius
+foundry,Foundry,HangMugs,ood_camera,19,20,100,0.4444,0,0,historical_radius
+foundry,Foundry,HangMugs,iid,20,21,300,0.0,0,0,historical_radius
+foundry,Foundry,HangMugs,ood_camera,20,21,300,0.0,0,0,historical_radius
+foundry,Foundry,HangMugs,iid,21,22,100,0.0,0,0,historical_radius
+foundry,Foundry,HangMugs,ood_camera,21,22,100,0.0,0,0,historical_radius
+foundry,Foundry,HangMugs,iid,22,23,100,0.3333,0,0,historical_radius
+foundry,Foundry,HangMugs,ood_camera,22,23,100,0.4444,0,0,historical_radius
+foundry,Foundry,HangMugs,iid,23,24,300,0.0,0,0,historical_radius
+foundry,Foundry,HangMugs,ood_camera,23,24,300,0.0,0,0,historical_radius
+foundry,Foundry,HangMugs,iid,24,25,200,0.0,0,0,historical_radius
+foundry,Foundry,HangMugs,ood_camera,24,25,200,0.3333,0,0,historical_radius
+foundry,Foundry,HangMugs,iid,25,26,100,0.0,0,0,historical_radius
+foundry,Foundry,HangMugs,ood_camera,25,26,100,0.0,0,0,historical_radius
+foundry,Foundry,HangMugs,iid,27,28,300,0.6667,0,0,historical_radius
+foundry,Foundry,HangMugs,ood_camera,27,28,300,0.0,0,0,historical_radius
+foundry,Foundry,HangMugs,iid,32,33,200,0.6667,0,0,historical_radius
+foundry,Foundry,HangMugs,ood_camera,32,33,200,0.0,0,0,historical_radius
+foundry,Foundry,HangMugs,iid,34,35,200,0.4444,0,0,historical_radius
+foundry,Foundry,HangMugs,ood_camera,34,35,200,0.1111,0,0,historical_radius
+foundry,Foundry,HangMugs,iid,35,36,200,0.1667,0,0,image_cohort_extension
+foundry,Foundry,HangMugs,ood_camera,35,36,200,0.3333,0,0,image_cohort_extension
+foundry,Foundry,HangMugs,iid,36,37,200,0.6667,0,0,image_cohort_extension
+foundry,Foundry,HangMugs,ood_camera,36,37,200,0.0,0,0,image_cohort_extension
+foundry,Foundry,HangMugs,iid,38,39,300,0.0,0,0,image_cohort_extension
+foundry,Foundry,HangMugs,ood_camera,38,39,300,0.0,0,0,image_cohort_extension
+foundry,Foundry,HangMugs,iid,39,40,300,0.3333,0,0,image_cohort_extension
+foundry,Foundry,HangMugs,ood_camera,39,40,300,0.0,0,0,image_cohort_extension
+foundry,Foundry,HangMugs,iid,44,45,100,0.0,0,0,image_cohort_extension
+foundry,Foundry,HangMugs,ood_camera,44,45,100,0.5,0,0,image_cohort_extension
+foundry,Foundry,HangMugs,iid,46,47,100,0.6667,0,0,image_cohort_extension
+foundry,Foundry,HangMugs,ood_camera,46,47,100,0.5,0,0,image_cohort_extension
+foundry,Foundry,CleanUpSpill,iid,1,2,100,0.2,0,0,historical_radius
+foundry,Foundry,CleanUpSpill,ood_camera,1,2,100,0.8,0,0,historical_radius
+foundry,Foundry,CleanUpSpill,iid,3,4,300,0.8,0,0,historical_radius
+foundry,Foundry,CleanUpSpill,ood_camera,3,4,300,0.0,0,0,historical_radius
+foundry,Foundry,CleanUpSpill,iid,4,5,200,0.4,0,0,historical_radius
+foundry,Foundry,CleanUpSpill,ood_camera,4,5,200,0.4,0,0,historical_radius
+foundry,Foundry,CleanUpSpill,iid,5,6,300,0.8,0,0,historical_radius
+foundry,Foundry,CleanUpSpill,ood_camera,5,6,300,0.4,0,0,historical_radius
+foundry,Foundry,CleanUpSpill,iid,8,9,100,0.8,0,0,historical_radius
+foundry,Foundry,CleanUpSpill,ood_camera,8,9,100,0.2,0,0,historical_radius
+foundry,Foundry,CleanUpSpill,iid,9,10,100,0.6,0,0,historical_radius
+foundry,Foundry,CleanUpSpill,ood_camera,9,10,100,0.6,0,0,historical_radius
+foundry,Foundry,CleanUpSpill,iid,10,11,300,0.8,0,0,historical_radius
+foundry,Foundry,CleanUpSpill,ood_camera,10,11,300,0.2,0,0,historical_radius
+foundry,Foundry,CleanUpSpill,iid,11,12,300,0.2,0,0,historical_radius
+foundry,Foundry,CleanUpSpill,ood_camera,11,12,300,0.4,0,0,historical_radius
+foundry,Foundry,CleanUpSpill,iid,12,13,200,0.0,0,0,historical_radius
+foundry,Foundry,CleanUpSpill,ood_camera,12,13,200,0.0,0,0,historical_radius
+foundry,Foundry,CleanUpSpill,iid,15,16,300,0.4,0,0,historical_radius
+foundry,Foundry,CleanUpSpill,ood_camera,15,16,300,0.2,0,0,historical_radius
+foundry,Foundry,CleanUpSpill,iid,16,17,200,0.6,0,0,historical_radius
+foundry,Foundry,CleanUpSpill,ood_camera,16,17,200,0.6,0,0,historical_radius
+foundry,Foundry,CleanUpSpill,iid,17,18,200,0.6,0,0,historical_radius
+foundry,Foundry,CleanUpSpill,ood_camera,17,18,200,0.0,0,0,historical_radius
+foundry,Foundry,CleanUpSpill,iid,18,19,100,0.8,0,0,historical_radius
+foundry,Foundry,CleanUpSpill,ood_camera,18,19,100,0.8,0,0,historical_radius
+foundry,Foundry,CleanUpSpill,iid,21,22,100,1.0,1,1,historical_radius
+foundry,Foundry,CleanUpSpill,ood_camera,21,22,100,0.8,0,0,historical_radius
+foundry,Foundry,CleanUpSpill,iid,22,23,300,0.8,0,0,historical_radius
+foundry,Foundry,CleanUpSpill,ood_camera,22,23,300,0.6,0,0,historical_radius
+foundry,Foundry,CleanUpSpill,iid,23,24,100,0.8,0,0,historical_radius
+foundry,Foundry,CleanUpSpill,ood_camera,23,24,100,0.8,0,0,historical_radius
+foundry,Foundry,CleanUpSpill,iid,25,26,100,0.2,0,0,historical_radius
+foundry,Foundry,CleanUpSpill,ood_camera,25,26,100,0.8,0,0,historical_radius
+foundry,Foundry,CleanUpSpill,iid,27,28,200,1.0,1,1,historical_radius
+foundry,Foundry,CleanUpSpill,ood_camera,27,28,200,0.4,0,0,historical_radius
+foundry,Foundry,CleanUpSpill,iid,28,29,300,0.8,0,0,historical_radius
+foundry,Foundry,CleanUpSpill,ood_camera,28,29,300,0.8,0,0,historical_radius
+foundry,Foundry,CleanUpSpill,iid,29,30,100,0.4,0,0,historical_radius
+foundry,Foundry,CleanUpSpill,ood_camera,29,30,100,0.8,0,0,historical_radius
+foundry,Foundry,CleanUpSpill,iid,30,31,100,0.8,0,0,historical_radius
+foundry,Foundry,CleanUpSpill,ood_camera,30,31,100,0.8,0,0,historical_radius
+foundry,Foundry,CleanUpSpill,iid,32,33,100,0.2,0,0,historical_radius
+foundry,Foundry,CleanUpSpill,ood_camera,32,33,100,0.2,0,0,historical_radius
+foundry,Foundry,CleanUpSpill,iid,33,34,300,0.4,0,0,historical_radius
+foundry,Foundry,CleanUpSpill,ood_camera,33,34,300,0.6,0,0,historical_radius
+foundry,Foundry,CleanUpSpill,iid,34,35,300,0.8,0,0,historical_radius
+foundry,Foundry,CleanUpSpill,ood_camera,34,35,300,0.8,0,0,historical_radius
+foundry,Foundry,CleanUpSpill,iid,36,37,100,0.8,0,0,image_cohort_extension
+foundry,Foundry,CleanUpSpill,ood_camera,36,37,100,0.2,0,0,image_cohort_extension
+foundry,Foundry,CleanUpSpill,iid,37,38,100,0.8,0,0,image_cohort_extension
+foundry,Foundry,CleanUpSpill,ood_camera,37,38,100,0.4,0,0,image_cohort_extension
+foundry,Foundry,CleanUpSpill,iid,38,39,200,0.6,0,0,image_cohort_extension
+foundry,Foundry,CleanUpSpill,ood_camera,38,39,200,0.4,0,0,image_cohort_extension
+foundry,Foundry,CleanUpSpill,iid,39,40,200,0.2,0,0,image_cohort_extension
+foundry,Foundry,CleanUpSpill,ood_camera,39,40,200,0.2,0,0,image_cohort_extension
+foundry,Foundry,CleanUpSpill,iid,42,43,300,0.2,0,0,image_cohort_extension
+foundry,Foundry,CleanUpSpill,ood_camera,42,43,300,0.2,0,0,image_cohort_extension
+foundry,Foundry,CleanUpSpill,iid,43,44,300,0.8,0,0,image_cohort_extension
+foundry,Foundry,CleanUpSpill,ood_camera,43,44,300,0.8,0,0,image_cohort_extension
+foundry,Foundry,CleanUpSpill,iid,44,45,300,0.2,0,0,image_cohort_extension
+foundry,Foundry,CleanUpSpill,ood_camera,44,45,300,0.0,0,0,image_cohort_extension
+foundry,Foundry,CleanUpSpill,iid,45,46,300,0.6,0,0,image_cohort_extension
+foundry,Foundry,CleanUpSpill,ood_camera,45,46,300,0.0,0,0,image_cohort_extension
+foundry,Foundry,CleanUpSpill,iid,46,47,200,0.6,0,0,image_cohort_extension
+foundry,Foundry,CleanUpSpill,ood_camera,46,47,200,0.0,0,0,image_cohort_extension
+foundry,Foundry,CleanUpSpill,iid,48,49,100,0.8,0,0,image_cohort_extension
+foundry,Foundry,CleanUpSpill,ood_camera,48,49,100,0.6,0,0,image_cohort_extension
+foundry,Foundry,CleanUpSpill,iid,49,50,200,0.2,0,0,image_cohort_extension
+foundry,Foundry,CleanUpSpill,ood_camera,49,50,200,0.4,0,0,image_cohort_extension
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,iid,0,1,300,0.8,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,ood_camera,0,1,300,0.6,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,iid,1,2,200,0.8,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,ood_camera,1,2,200,0.6,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,iid,2,3,300,0.6,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,ood_camera,2,3,300,0.2,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,iid,3,4,200,0.6,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,ood_camera,3,4,200,0.8,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,iid,4,5,200,0.8,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,ood_camera,4,5,200,0.4,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,iid,5,6,300,0.6,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,ood_camera,5,6,300,0.8,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,iid,6,7,200,0.6,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,ood_camera,6,7,200,0.6,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,iid,7,8,200,0.8,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,ood_camera,7,8,200,0.4,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,iid,8,9,200,1.0,1,1,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,ood_camera,8,9,200,0.4,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,iid,9,10,200,0.8,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,ood_camera,9,10,200,0.2,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,iid,10,11,300,0.6,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,ood_camera,10,11,300,0.8,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,iid,11,12,100,0.8,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,ood_camera,11,12,100,0.8,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,iid,12,13,100,0.6,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,ood_camera,12,13,100,0.4,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,iid,13,14,200,0.6,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,ood_camera,13,14,200,0.4,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,iid,14,15,200,0.8,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,ood_camera,14,15,200,0.6,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,iid,15,16,300,0.8,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,ood_camera,15,16,300,0.4,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,iid,16,17,100,0.6,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,ood_camera,16,17,100,0.6,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,iid,17,18,300,0.6,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,ood_camera,17,18,300,1.0,1,1,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,iid,18,19,200,0.8,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,ood_camera,18,19,200,0.2,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,iid,19,20,200,0.6,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,ood_camera,19,20,200,0.6,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,iid,20,21,100,0.6,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,ood_camera,20,21,100,0.8,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,iid,21,22,100,0.4,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,ood_camera,21,22,100,0.0,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,iid,22,23,200,0.4,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,ood_camera,22,23,200,0.6,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,iid,23,24,100,0.8,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,ood_camera,23,24,100,0.4,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,iid,24,25,100,0.8,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,ood_camera,24,25,100,0.4,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,iid,25,26,300,0.8,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,ood_camera,25,26,300,0.6,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,iid,28,29,100,0.8,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,ood_camera,28,29,100,0.4,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,iid,29,30,300,0.4,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,ood_camera,29,30,300,1.0,1,1,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,iid,30,31,300,1.0,1,1,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,ood_camera,30,31,300,0.4,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,iid,33,34,100,0.6,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,ood_camera,33,34,100,0.6,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,iid,34,35,100,0.8,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,ood_camera,34,35,100,0.6,0,0,historical_radius
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,iid,43,44,100,0.8,0,0,image_cohort_extension
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,ood_camera,43,44,100,0.4,0,0,image_cohort_extension
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,iid,46,47,100,0.4,0,0,image_cohort_extension
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,ood_camera,46,47,100,0.6,0,0,image_cohort_extension
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,iid,47,48,300,0.6,0,0,image_cohort_extension
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,ood_camera,47,48,300,0.0,0,0,image_cohort_extension
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,iid,48,49,200,0.8,0,0,image_cohort_extension
+flexpi,Flex-π RGBD,PlaceTeaBagInTeapot,ood_camera,48,49,200,0.8,0,0,image_cohort_extension
+flexpi,Flex-π RGBD,SortUtensils,iid,2,3,100,0.8333,0,0,historical_radius
+flexpi,Flex-π RGBD,SortUtensils,ood_camera,2,3,100,0.9167,0,0,historical_radius
+flexpi,Flex-π RGBD,SortUtensils,iid,3,4,300,0.1667,0,0,historical_radius
+flexpi,Flex-π RGBD,SortUtensils,ood_camera,3,4,300,0.3333,0,0,historical_radius
+flexpi,Flex-π RGBD,SortUtensils,iid,5,6,100,0.3333,0,0,historical_radius
+flexpi,Flex-π RGBD,SortUtensils,ood_camera,5,6,100,0.8333,0,0,historical_radius
+flexpi,Flex-π RGBD,SortUtensils,iid,6,7,300,0.8333,0,0,historical_radius
+flexpi,Flex-π RGBD,SortUtensils,ood_camera,6,7,300,0.3333,0,0,historical_radius
+flexpi,Flex-π RGBD,SortUtensils,iid,8,9,300,0.6667,0,0,historical_radius
+flexpi,Flex-π RGBD,SortUtensils,ood_camera,8,9,300,0.0556,0,0,historical_radius
+flexpi,Flex-π RGBD,SortUtensils,iid,9,10,100,1.0,1,1,historical_radius
+flexpi,Flex-π RGBD,SortUtensils,ood_camera,9,10,100,0.8333,0,0,historical_radius
+flexpi,Flex-π RGBD,SortUtensils,iid,10,11,200,0.8333,0,0,historical_radius
+flexpi,Flex-π RGBD,SortUtensils,ood_camera,10,11,200,0.6667,0,0,historical_radius
+flexpi,Flex-π RGBD,SortUtensils,iid,11,12,300,0.8333,0,0,historical_radius
+flexpi,Flex-π RGBD,SortUtensils,ood_camera,11,12,300,0.0,0,0,historical_radius
+flexpi,Flex-π RGBD,SortUtensils,iid,12,13,100,0.9167,0,0,historical_radius
+flexpi,Flex-π RGBD,SortUtensils,ood_camera,12,13,100,0.9167,0,0,historical_radius
+flexpi,Flex-π RGBD,SortUtensils,iid,13,14,200,1.0,1,0,historical_radius
+flexpi,Flex-π RGBD,SortUtensils,ood_camera,13,14,200,1.0,1,1,historical_radius
+flexpi,Flex-π RGBD,SortUtensils,iid,14,15,200,0.6667,0,0,historical_radius
+flexpi,Flex-π RGBD,SortUtensils,ood_camera,14,15,200,0.0,0,0,historical_radius
+flexpi,Flex-π RGBD,SortUtensils,iid,16,17,100,0.8333,0,0,historical_radius
+flexpi,Flex-π RGBD,SortUtensils,ood_camera,16,17,100,0.8333,0,0,historical_radius
+flexpi,Flex-π RGBD,SortUtensils,iid,17,18,100,0.8333,0,0,historical_radius
+flexpi,Flex-π RGBD,SortUtensils,ood_camera,17,18,100,0.8333,0,0,historical_radius
+flexpi,Flex-π RGBD,SortUtensils,iid,18,19,200,0.3333,0,0,historical_radius
+flexpi,Flex-π RGBD,SortUtensils,ood_camera,18,19,200,0.5,0,0,historical_radius
+flexpi,Flex-π RGBD,SortUtensils,iid,19,20,200,0.8333,0,1,historical_radius
+flexpi,Flex-π RGBD,SortUtensils,ood_camera,19,20,200,0.0,0,0,historical_radius
+flexpi,Flex-π RGBD,SortUtensils,iid,20,21,100,0.5556,0,0,historical_radius
+flexpi,Flex-π RGBD,SortUtensils,ood_camera,20,21,100,0.6111,0,0,historical_radius
+flexpi,Flex-π RGBD,SortUtensils,iid,21,22,300,0.8333,0,0,historical_radius
+flexpi,Flex-π RGBD,SortUtensils,ood_camera,21,22,300,0.6667,0,0,historical_radius
+flexpi,Flex-π RGBD,SortUtensils,iid,22,23,100,0.8333,0,0,historical_radius
+flexpi,Flex-π RGBD,SortUtensils,ood_camera,22,23,100,0.3333,0,0,historical_radius
+flexpi,Flex-π RGBD,SortUtensils,iid,25,26,200,1.0,1,1,historical_radius
+flexpi,Flex-π RGBD,SortUtensils,ood_camera,25,26,200,0.8333,0,0,historical_radius
+flexpi,Flex-π RGBD,SortUtensils,iid,26,27,200,1.0,1,1,historical_radius
+flexpi,Flex-π RGBD,SortUtensils,ood_camera,26,27,200,0.6667,0,0,historical_radius
+flexpi,Flex-π RGBD,SortUtensils,iid,27,28,100,0.6111,0,0,historical_radius
+flexpi,Flex-π RGBD,SortUtensils,ood_camera,27,28,100,0.7778,0,0,historical_radius
+flexpi,Flex-π RGBD,SortUtensils,iid,29,30,300,0.8333,0,1,historical_radius
+flexpi,Flex-π RGBD,SortUtensils,ood_camera,29,30,300,0.0,0,0,historical_radius
+flexpi,Flex-π RGBD,SortUtensils,iid,31,32,300,1.0,1,1,historical_radius
+flexpi,Flex-π RGBD,SortUtensils,ood_camera,31,32,300,0.3333,0,0,historical_radius
+flexpi,Flex-π RGBD,SortUtensils,iid,32,33,300,0.75,0,0,historical_radius
+flexpi,Flex-π RGBD,SortUtensils,ood_camera,32,33,300,0.9167,0,0,historical_radius
+flexpi,Flex-π RGBD,SortUtensils,iid,34,35,200,1.0,1,1,historical_radius
+flexpi,Flex-π RGBD,SortUtensils,ood_camera,34,35,200,0.0,0,0,historical_radius
+flexpi,Flex-π RGBD,SortUtensils,iid,35,36,200,0.75,0,0,image_cohort_extension
+flexpi,Flex-π RGBD,SortUtensils,ood_camera,35,36,200,0.1667,0,0,image_cohort_extension
+flexpi,Flex-π RGBD,SortUtensils,iid,36,37,300,0.4444,0,0,image_cohort_extension
+flexpi,Flex-π RGBD,SortUtensils,ood_camera,36,37,300,0.0,0,0,image_cohort_extension
+flexpi,Flex-π RGBD,SortUtensils,iid,41,42,100,0.6667,0,0,image_cohort_extension
+flexpi,Flex-π RGBD,SortUtensils,ood_camera,41,42,100,0.1667,0,0,image_cohort_extension
+flexpi,Flex-π RGBD,SortUtensils,iid,42,43,100,0.8333,0,0,image_cohort_extension
+flexpi,Flex-π RGBD,SortUtensils,ood_camera,42,43,100,0.6667,0,0,image_cohort_extension
+flexpi,Flex-π RGBD,SortUtensils,iid,43,44,200,0.8333,0,0,image_cohort_extension
+flexpi,Flex-π RGBD,SortUtensils,ood_camera,43,44,200,0.5833,0,0,image_cohort_extension
+flexpi,Flex-π RGBD,SortUtensils,iid,44,45,200,1.0,1,1,image_cohort_extension
+flexpi,Flex-π RGBD,SortUtensils,ood_camera,44,45,200,1.0,1,1,image_cohort_extension
+flexpi,Flex-π RGBD,SortUtensils,iid,45,46,100,0.9167,0,1,image_cohort_extension
+flexpi,Flex-π RGBD,SortUtensils,ood_camera,45,46,100,0.1667,0,0,image_cohort_extension
+flexpi,Flex-π RGBD,SortUtensils,iid,46,47,300,0.8333,0,0,image_cohort_extension
+flexpi,Flex-π RGBD,SortUtensils,ood_camera,46,47,300,0.0,0,0,image_cohort_extension
+flexpi,Flex-π RGBD,SortUtensils,iid,47,48,100,0.6667,0,1,image_cohort_extension
+flexpi,Flex-π RGBD,SortUtensils,ood_camera,47,48,100,0.3333,0,0,image_cohort_extension
+flexpi,Flex-π RGBD,SortUtensils,iid,49,50,300,0.8333,0,0,image_cohort_extension
+flexpi,Flex-π RGBD,SortUtensils,ood_camera,49,50,300,0.3889,0,0,image_cohort_extension
+flexpi,Flex-π RGBD,HangMugs,iid,0,1,100,1.0,1,1,historical_radius
+flexpi,Flex-π RGBD,HangMugs,ood_camera,0,1,100,0.6667,0,0,historical_radius
+flexpi,Flex-π RGBD,HangMugs,iid,1,2,200,0.6667,0,0,historical_radius
+flexpi,Flex-π RGBD,HangMugs,ood_camera,1,2,200,0.6667,0,0,historical_radius
+flexpi,Flex-π RGBD,HangMugs,iid,2,3,100,0.6667,0,0,historical_radius
+flexpi,Flex-π RGBD,HangMugs,ood_camera,2,3,100,0.6667,0,0,historical_radius
+flexpi,Flex-π RGBD,HangMugs,iid,3,4,300,1.0,1,1,historical_radius
+flexpi,Flex-π RGBD,HangMugs,ood_camera,3,4,300,0.6667,0,0,historical_radius
+flexpi,Flex-π RGBD,HangMugs,iid,4,5,200,0.6667,0,0,historical_radius
+flexpi,Flex-π RGBD,HangMugs,ood_camera,4,5,200,0.6667,0,0,historical_radius
+flexpi,Flex-π RGBD,HangMugs,iid,5,6,100,0.8333,0,0,historical_radius
+flexpi,Flex-π RGBD,HangMugs,ood_camera,5,6,100,0.3333,0,0,historical_radius
+flexpi,Flex-π RGBD,HangMugs,iid,6,7,200,0.6667,0,0,historical_radius
+flexpi,Flex-π RGBD,HangMugs,ood_camera,6,7,200,0.0,0,0,historical_radius
+flexpi,Flex-π RGBD,HangMugs,iid,7,8,300,0.6667,0,0,historical_radius
+flexpi,Flex-π RGBD,HangMugs,ood_camera,7,8,300,0.6667,0,0,historical_radius
+flexpi,Flex-π RGBD,HangMugs,iid,8,9,100,1.0,1,1,historical_radius
+flexpi,Flex-π RGBD,HangMugs,ood_camera,8,9,100,0.6667,0,0,historical_radius
+flexpi,Flex-π RGBD,HangMugs,iid,9,10,300,0.6667,0,0,historical_radius
+flexpi,Flex-π RGBD,HangMugs,ood_camera,9,10,300,0.6667,0,0,historical_radius
+flexpi,Flex-π RGBD,HangMugs,iid,10,11,200,0.7778,0,0,historical_radius
+flexpi,Flex-π RGBD,HangMugs,ood_camera,10,11,200,0.2222,0,0,historical_radius
+flexpi,Flex-π RGBD,HangMugs,iid,11,12,200,0.6667,0,0,historical_radius
+flexpi,Flex-π RGBD,HangMugs,ood_camera,11,12,200,0.3333,0,0,historical_radius
+flexpi,Flex-π RGBD,HangMugs,iid,12,13,100,0.6667,0,0,historical_radius
+flexpi,Flex-π RGBD,HangMugs,ood_camera,12,13,100,0.6667,0,0,historical_radius
+flexpi,Flex-π RGBD,HangMugs,iid,13,14,300,0.6667,0,0,historical_radius
+flexpi,Flex-π RGBD,HangMugs,ood_camera,13,14,300,0.6667,0,0,historical_radius
+flexpi,Flex-π RGBD,HangMugs,iid,14,15,300,0.6667,0,0,historical_radius
+flexpi,Flex-π RGBD,HangMugs,ood_camera,14,15,300,0.6667,0,0,historical_radius
+flexpi,Flex-π RGBD,HangMugs,iid,15,16,200,0.6667,0,0,historical_radius
+flexpi,Flex-π RGBD,HangMugs,ood_camera,15,16,200,0.0,0,0,historical_radius
+flexpi,Flex-π RGBD,HangMugs,iid,16,17,200,1.0,1,1,historical_radius
+flexpi,Flex-π RGBD,HangMugs,ood_camera,16,17,200,0.0,0,0,historical_radius
+flexpi,Flex-π RGBD,HangMugs,iid,17,18,300,0.6667,0,0,historical_radius
+flexpi,Flex-π RGBD,HangMugs,ood_camera,17,18,300,0.2222,0,0,historical_radius
+flexpi,Flex-π RGBD,HangMugs,iid,18,19,200,0.8333,0,0,historical_radius
+flexpi,Flex-π RGBD,HangMugs,ood_camera,18,19,200,0.6667,0,0,historical_radius
+flexpi,Flex-π RGBD,HangMugs,iid,19,20,100,0.7778,0,0,historical_radius
+flexpi,Flex-π RGBD,HangMugs,ood_camera,19,20,100,0.7778,0,0,historical_radius
+flexpi,Flex-π RGBD,HangMugs,iid,20,21,300,0.6667,0,0,historical_radius
+flexpi,Flex-π RGBD,HangMugs,ood_camera,20,21,300,0.6667,0,0,historical_radius
+flexpi,Flex-π RGBD,HangMugs,iid,21,22,100,0.6667,0,0,historical_radius
+flexpi,Flex-π RGBD,HangMugs,ood_camera,21,22,100,0.6667,0,0,historical_radius
+flexpi,Flex-π RGBD,HangMugs,iid,22,23,100,0.7778,0,0,historical_radius
+flexpi,Flex-π RGBD,HangMugs,ood_camera,22,23,100,0.6667,0,0,historical_radius
+flexpi,Flex-π RGBD,HangMugs,iid,23,24,300,0.6667,0,0,historical_radius
+flexpi,Flex-π RGBD,HangMugs,ood_camera,23,24,300,0.0,0,0,historical_radius
+flexpi,Flex-π RGBD,HangMugs,iid,24,25,200,0.6667,0,0,historical_radius
+flexpi,Flex-π RGBD,HangMugs,ood_camera,24,25,200,0.0,0,0,historical_radius
+flexpi,Flex-π RGBD,HangMugs,iid,25,26,100,1.0,1,1,historical_radius
+flexpi,Flex-π RGBD,HangMugs,ood_camera,25,26,100,0.6667,0,0,historical_radius
+flexpi,Flex-π RGBD,HangMugs,iid,27,28,300,0.0,0,0,historical_radius
+flexpi,Flex-π RGBD,HangMugs,ood_camera,27,28,300,0.0,0,0,historical_radius
+flexpi,Flex-π RGBD,HangMugs,iid,32,33,200,0.6667,0,0,historical_radius
+flexpi,Flex-π RGBD,HangMugs,ood_camera,32,33,200,0.6667,0,0,historical_radius
+flexpi,Flex-π RGBD,HangMugs,iid,34,35,200,0.7778,0,0,historical_radius
+flexpi,Flex-π RGBD,HangMugs,ood_camera,34,35,200,0.2222,0,0,historical_radius
+flexpi,Flex-π RGBD,HangMugs,iid,35,36,200,1.0,1,1,image_cohort_extension
+flexpi,Flex-π RGBD,HangMugs,ood_camera,35,36,200,0.6667,0,0,image_cohort_extension
+flexpi,Flex-π RGBD,HangMugs,iid,36,37,200,0.6667,0,0,image_cohort_extension
+flexpi,Flex-π RGBD,HangMugs,ood_camera,36,37,200,0.6667,0,0,image_cohort_extension
+flexpi,Flex-π RGBD,HangMugs,iid,38,39,300,0.6667,0,0,image_cohort_extension
+flexpi,Flex-π RGBD,HangMugs,ood_camera,38,39,300,0.6667,0,0,image_cohort_extension
+flexpi,Flex-π RGBD,HangMugs,iid,39,40,300,0.8333,0,0,image_cohort_extension
+flexpi,Flex-π RGBD,HangMugs,ood_camera,39,40,300,0.6667,0,0,image_cohort_extension
+flexpi,Flex-π RGBD,HangMugs,iid,44,45,100,0.8333,0,0,image_cohort_extension
+flexpi,Flex-π RGBD,HangMugs,ood_camera,44,45,100,0.0,0,0,image_cohort_extension
+flexpi,Flex-π RGBD,HangMugs,iid,46,47,100,0.6667,0,0,image_cohort_extension
+flexpi,Flex-π RGBD,HangMugs,ood_camera,46,47,100,0.5,0,0,image_cohort_extension
+flexpi,Flex-π RGBD,CleanUpSpill,iid,1,2,100,0.8,0,0,historical_radius
+flexpi,Flex-π RGBD,CleanUpSpill,ood_camera,1,2,100,0.8,0,0,historical_radius
+flexpi,Flex-π RGBD,CleanUpSpill,iid,3,4,300,1.0,1,1,historical_radius
+flexpi,Flex-π RGBD,CleanUpSpill,ood_camera,3,4,300,0.8,0,1,historical_radius
+flexpi,Flex-π RGBD,CleanUpSpill,iid,4,5,200,0.8,0,0,historical_radius
+flexpi,Flex-π RGBD,CleanUpSpill,ood_camera,4,5,200,0.6,0,0,historical_radius
+flexpi,Flex-π RGBD,CleanUpSpill,iid,5,6,300,0.8,0,0,historical_radius
+flexpi,Flex-π RGBD,CleanUpSpill,ood_camera,5,6,300,1.0,1,1,historical_radius
+flexpi,Flex-π RGBD,CleanUpSpill,iid,8,9,100,0.6,0,0,historical_radius
+flexpi,Flex-π RGBD,CleanUpSpill,ood_camera,8,9,100,0.8,0,0,historical_radius
+flexpi,Flex-π RGBD,CleanUpSpill,iid,9,10,100,0.8,0,0,historical_radius
+flexpi,Flex-π RGBD,CleanUpSpill,ood_camera,9,10,100,1.0,1,1,historical_radius
+flexpi,Flex-π RGBD,CleanUpSpill,iid,10,11,300,1.0,1,1,historical_radius
+flexpi,Flex-π RGBD,CleanUpSpill,ood_camera,10,11,300,0.4,0,0,historical_radius
+flexpi,Flex-π RGBD,CleanUpSpill,iid,11,12,300,1.0,1,1,historical_radius
+flexpi,Flex-π RGBD,CleanUpSpill,ood_camera,11,12,300,1.0,1,1,historical_radius
+flexpi,Flex-π RGBD,CleanUpSpill,iid,12,13,200,0.8,0,0,historical_radius
+flexpi,Flex-π RGBD,CleanUpSpill,ood_camera,12,13,200,0.4,0,0,historical_radius
+flexpi,Flex-π RGBD,CleanUpSpill,iid,15,16,300,1.0,1,1,historical_radius
+flexpi,Flex-π RGBD,CleanUpSpill,ood_camera,15,16,300,0.6,0,0,historical_radius
+flexpi,Flex-π RGBD,CleanUpSpill,iid,16,17,200,0.8,0,0,historical_radius
+flexpi,Flex-π RGBD,CleanUpSpill,ood_camera,16,17,200,0.0,0,0,historical_radius
+flexpi,Flex-π RGBD,CleanUpSpill,iid,17,18,200,1.0,1,1,historical_radius
+flexpi,Flex-π RGBD,CleanUpSpill,ood_camera,17,18,200,1.0,1,1,historical_radius
+flexpi,Flex-π RGBD,CleanUpSpill,iid,18,19,100,0.6,0,0,historical_radius
+flexpi,Flex-π RGBD,CleanUpSpill,ood_camera,18,19,100,1.0,1,1,historical_radius
+flexpi,Flex-π RGBD,CleanUpSpill,iid,21,22,100,1.0,1,1,historical_radius
+flexpi,Flex-π RGBD,CleanUpSpill,ood_camera,21,22,100,1.0,1,1,historical_radius
+flexpi,Flex-π RGBD,CleanUpSpill,iid,22,23,300,1.0,1,1,historical_radius
+flexpi,Flex-π RGBD,CleanUpSpill,ood_camera,22,23,300,1.0,1,1,historical_radius
+flexpi,Flex-π RGBD,CleanUpSpill,iid,23,24,100,0.8,0,0,historical_radius
+flexpi,Flex-π RGBD,CleanUpSpill,ood_camera,23,24,100,1.0,1,1,historical_radius
+flexpi,Flex-π RGBD,CleanUpSpill,iid,25,26,100,0.8,0,0,historical_radius
+flexpi,Flex-π RGBD,CleanUpSpill,ood_camera,25,26,100,0.8,0,0,historical_radius
+flexpi,Flex-π RGBD,CleanUpSpill,iid,27,28,200,1.0,1,1,historical_radius
+flexpi,Flex-π RGBD,CleanUpSpill,ood_camera,27,28,200,1.0,1,1,historical_radius
+flexpi,Flex-π RGBD,CleanUpSpill,iid,28,29,300,1.0,1,1,historical_radius
+flexpi,Flex-π RGBD,CleanUpSpill,ood_camera,28,29,300,0.8,0,0,historical_radius
+flexpi,Flex-π RGBD,CleanUpSpill,iid,29,30,100,0.8,0,0,historical_radius
+flexpi,Flex-π RGBD,CleanUpSpill,ood_camera,29,30,100,0.8,0,0,historical_radius
+flexpi,Flex-π RGBD,CleanUpSpill,iid,30,31,100,1.0,1,1,historical_radius
+flexpi,Flex-π RGBD,CleanUpSpill,ood_camera,30,31,100,0.8,0,0,historical_radius
+flexpi,Flex-π RGBD,CleanUpSpill,iid,32,33,100,0.8,0,0,historical_radius
+flexpi,Flex-π RGBD,CleanUpSpill,ood_camera,32,33,100,0.4,0,0,historical_radius
+flexpi,Flex-π RGBD,CleanUpSpill,iid,33,34,300,0.8,0,0,historical_radius
+flexpi,Flex-π RGBD,CleanUpSpill,ood_camera,33,34,300,1.0,1,1,historical_radius
+flexpi,Flex-π RGBD,CleanUpSpill,iid,34,35,300,1.0,1,1,historical_radius
+flexpi,Flex-π RGBD,CleanUpSpill,ood_camera,34,35,300,0.8,0,0,historical_radius
+flexpi,Flex-π RGBD,CleanUpSpill,iid,36,37,100,1.0,1,1,image_cohort_extension
+flexpi,Flex-π RGBD,CleanUpSpill,ood_camera,36,37,100,0.6,0,0,image_cohort_extension
+flexpi,Flex-π RGBD,CleanUpSpill,iid,37,38,100,0.8,0,0,image_cohort_extension
+flexpi,Flex-π RGBD,CleanUpSpill,ood_camera,37,38,100,1.0,1,1,image_cohort_extension
+flexpi,Flex-π RGBD,CleanUpSpill,iid,38,39,200,1.0,1,1,image_cohort_extension
+flexpi,Flex-π RGBD,CleanUpSpill,ood_camera,38,39,200,0.8,0,0,image_cohort_extension
+flexpi,Flex-π RGBD,CleanUpSpill,iid,39,40,200,0.8,0,0,image_cohort_extension
+flexpi,Flex-π RGBD,CleanUpSpill,ood_camera,39,40,200,1.0,1,1,image_cohort_extension
+flexpi,Flex-π RGBD,CleanUpSpill,iid,42,43,300,1.0,1,1,image_cohort_extension
+flexpi,Flex-π RGBD,CleanUpSpill,ood_camera,42,43,300,0.0,0,0,image_cohort_extension
+flexpi,Flex-π RGBD,CleanUpSpill,iid,43,44,300,0.8,0,0,image_cohort_extension
+flexpi,Flex-π RGBD,CleanUpSpill,ood_camera,43,44,300,1.0,1,1,image_cohort_extension
+flexpi,Flex-π RGBD,CleanUpSpill,iid,44,45,300,0.6,0,0,image_cohort_extension
+flexpi,Flex-π RGBD,CleanUpSpill,ood_camera,44,45,300,1.0,1,1,image_cohort_extension
+flexpi,Flex-π RGBD,CleanUpSpill,iid,45,46,300,1.0,1,1,image_cohort_extension
+flexpi,Flex-π RGBD,CleanUpSpill,ood_camera,45,46,300,0.8,0,0,image_cohort_extension
+flexpi,Flex-π RGBD,CleanUpSpill,iid,46,47,200,0.8,0,0,image_cohort_extension
+flexpi,Flex-π RGBD,CleanUpSpill,ood_camera,46,47,200,0.8,0,0,image_cohort_extension
+flexpi,Flex-π RGBD,CleanUpSpill,iid,48,49,100,1.0,1,1,image_cohort_extension
+flexpi,Flex-π RGBD,CleanUpSpill,ood_camera,48,49,100,0.4,0,0,image_cohort_extension
+flexpi,Flex-π RGBD,CleanUpSpill,iid,49,50,200,1.0,1,1,image_cohort_extension
+flexpi,Flex-π RGBD,CleanUpSpill,ood_camera,49,50,200,0.6,0,0,image_cohort_extension
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,iid,0,1,300,0.2,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,ood_camera,0,1,300,0.0,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,iid,1,2,200,0.6,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,ood_camera,1,2,200,0.2,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,iid,2,3,300,0.4,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,ood_camera,2,3,300,0.0,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,iid,3,4,200,0.4,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,ood_camera,3,4,200,0.2,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,iid,4,5,200,0.4,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,ood_camera,4,5,200,0.0,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,iid,5,6,300,0.2,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,ood_camera,5,6,300,0.2,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,iid,6,7,200,0.2,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,ood_camera,6,7,200,0.4,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,iid,7,8,200,0.4,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,ood_camera,7,8,200,0.4,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,iid,8,9,200,0.8,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,ood_camera,8,9,200,0.0,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,iid,9,10,200,0.6,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,ood_camera,9,10,200,0.2,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,iid,10,11,300,0.6,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,ood_camera,10,11,300,0.2,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,iid,11,12,100,0.6,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,ood_camera,11,12,100,0.4,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,iid,12,13,100,0.4,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,ood_camera,12,13,100,0.0,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,iid,13,14,200,0.4,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,ood_camera,13,14,200,0.0,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,iid,14,15,200,0.6,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,ood_camera,14,15,200,0.0,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,iid,15,16,300,0.2,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,ood_camera,15,16,300,0.0,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,iid,16,17,100,0.8,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,ood_camera,16,17,100,0.4,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,iid,17,18,300,0.2,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,ood_camera,17,18,300,0.2,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,iid,18,19,200,0.8,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,ood_camera,18,19,200,0.2,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,iid,19,20,200,0.6,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,ood_camera,19,20,200,0.0,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,iid,20,21,100,0.4,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,ood_camera,20,21,100,0.2,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,iid,21,22,100,0.2,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,ood_camera,21,22,100,0.4,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,iid,22,23,200,0.6,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,ood_camera,22,23,200,0.4,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,iid,23,24,100,0.4,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,ood_camera,23,24,100,0.2,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,iid,24,25,100,0.6,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,ood_camera,24,25,100,0.4,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,iid,25,26,300,0.4,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,ood_camera,25,26,300,0.2,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,iid,28,29,100,0.4,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,ood_camera,28,29,100,0.6,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,iid,29,30,300,0.4,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,ood_camera,29,30,300,0.2,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,iid,30,31,300,0.4,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,ood_camera,30,31,300,0.2,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,iid,33,34,100,0.4,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,ood_camera,33,34,100,0.4,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,iid,34,35,100,0.6,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,ood_camera,34,35,100,0.4,0,0,historical_radius
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,iid,43,44,100,0.4,0,0,image_cohort_extension
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,ood_camera,43,44,100,0.4,0,0,image_cohort_extension
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,iid,46,47,100,0.2,0,0,image_cohort_extension
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,ood_camera,46,47,100,0.4,0,0,image_cohort_extension
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,iid,47,48,300,0.2,0,0,image_cohort_extension
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,ood_camera,47,48,300,0.0,0,0,image_cohort_extension
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,iid,48,49,200,0.8,0,0,image_cohort_extension
+cosmos3,Cosmos3,PlaceTeaBagInTeapot,ood_camera,48,49,200,0.2,0,0,image_cohort_extension
+cosmos3,Cosmos3,SortUtensils,iid,2,3,100,0.8333,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,ood_camera,2,3,100,0.1667,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,iid,3,4,300,0.0,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,ood_camera,3,4,300,0.0,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,iid,5,6,100,0.3333,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,ood_camera,5,6,100,0.3333,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,iid,6,7,300,0.3333,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,ood_camera,6,7,300,0.1667,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,iid,8,9,300,0.1667,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,ood_camera,8,9,300,0.0556,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,iid,9,10,100,0.3333,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,ood_camera,9,10,100,0.3333,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,iid,10,11,200,0.3333,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,ood_camera,10,11,200,0.3333,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,iid,11,12,300,0.5833,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,ood_camera,11,12,300,0.0,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,iid,12,13,100,0.1667,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,ood_camera,12,13,100,0.6667,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,iid,13,14,200,0.3333,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,ood_camera,13,14,200,0.3333,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,iid,14,15,200,0.1667,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,ood_camera,14,15,200,0.1667,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,iid,16,17,100,0.3333,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,ood_camera,16,17,100,0.3333,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,iid,17,18,100,1.0,1,1,image_replacement
+cosmos3,Cosmos3,SortUtensils,ood_camera,17,18,100,0.6667,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,iid,18,19,200,0.125,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,ood_camera,18,19,200,0.2083,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,iid,19,20,200,0.6667,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,ood_camera,19,20,200,0.0,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,iid,20,21,100,0.0556,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,ood_camera,20,21,100,0.0,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,iid,21,22,300,0.6667,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,ood_camera,21,22,300,0.0,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,iid,22,23,100,0.3333,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,ood_camera,22,23,100,0.1667,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,iid,25,26,200,1.0,1,1,image_replacement
+cosmos3,Cosmos3,SortUtensils,ood_camera,25,26,200,1.0,1,1,image_replacement
+cosmos3,Cosmos3,SortUtensils,iid,26,27,200,0.3333,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,ood_camera,26,27,200,0.1667,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,iid,27,28,100,0.6667,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,ood_camera,27,28,100,0.4444,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,iid,29,30,300,0.3333,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,ood_camera,29,30,300,0.1667,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,iid,31,32,300,0.3333,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,ood_camera,31,32,300,0.1667,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,iid,32,33,300,0.8333,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,ood_camera,32,33,300,0.0,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,iid,34,35,200,0.3333,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,ood_camera,34,35,200,0.3333,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,iid,35,36,200,0.1667,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,ood_camera,35,36,200,0.0,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,iid,36,37,300,0.2222,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,ood_camera,36,37,300,0.0,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,iid,41,42,100,0.1667,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,ood_camera,41,42,100,0.3333,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,iid,42,43,100,0.3333,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,ood_camera,42,43,100,0.3333,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,iid,43,44,200,0.5,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,ood_camera,43,44,200,0.0,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,iid,44,45,200,0.8333,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,ood_camera,44,45,200,0.3333,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,iid,45,46,100,0.5,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,ood_camera,45,46,100,0.1667,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,iid,46,47,300,0.8333,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,ood_camera,46,47,300,0.1667,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,iid,47,48,100,0.3333,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,ood_camera,47,48,100,0.0,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,iid,49,50,300,0.5,0,0,image_replacement
+cosmos3,Cosmos3,SortUtensils,ood_camera,49,50,300,0.3333,0,0,image_replacement
+cosmos3,Cosmos3,HangMugs,iid,0,1,100,0.6667,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,ood_camera,0,1,100,0.6667,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,iid,1,2,200,0.6667,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,ood_camera,1,2,200,0.6667,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,iid,2,3,100,0.3333,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,ood_camera,2,3,100,0.3333,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,iid,3,4,300,0.6667,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,ood_camera,3,4,300,0.3333,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,iid,4,5,200,0.6667,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,ood_camera,4,5,200,0.6667,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,iid,5,6,100,0.6667,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,ood_camera,5,6,100,0.6667,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,iid,6,7,200,0.6667,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,ood_camera,6,7,200,0.6667,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,iid,7,8,300,0.6667,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,ood_camera,7,8,300,0.0,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,iid,8,9,100,0.6667,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,ood_camera,8,9,100,0.6667,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,iid,9,10,300,0.6667,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,ood_camera,9,10,300,0.6667,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,iid,10,11,200,0.2222,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,ood_camera,10,11,200,0.4444,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,iid,11,12,200,0.6667,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,ood_camera,11,12,200,0.3333,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,iid,12,13,100,0.6667,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,ood_camera,12,13,100,0.6667,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,iid,13,14,300,0.6667,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,ood_camera,13,14,300,0.0,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,iid,14,15,300,0.6667,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,ood_camera,14,15,300,0.0,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,iid,15,16,200,0.6667,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,ood_camera,15,16,200,0.0,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,iid,16,17,200,0.6667,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,ood_camera,16,17,200,0.6667,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,iid,17,18,300,0.3333,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,ood_camera,17,18,300,0.3333,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,iid,18,19,200,0.6667,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,ood_camera,18,19,200,0.3333,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,iid,19,20,100,0.6667,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,ood_camera,19,20,100,0.5556,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,iid,20,21,300,0.6667,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,ood_camera,20,21,300,0.6667,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,iid,21,22,100,0.6667,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,ood_camera,21,22,100,0.6667,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,iid,22,23,100,0.5556,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,ood_camera,22,23,100,0.5556,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,iid,23,24,300,0.6667,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,ood_camera,23,24,300,0.0,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,iid,24,25,200,0.3333,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,ood_camera,24,25,200,0.6667,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,iid,25,26,100,0.6667,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,ood_camera,25,26,100,0.0,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,iid,27,28,300,0.6667,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,ood_camera,27,28,300,0.6667,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,iid,32,33,200,0.6667,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,ood_camera,32,33,200,0.6667,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,iid,34,35,200,0.4444,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,ood_camera,34,35,200,0.2222,0,0,historical_radius
+cosmos3,Cosmos3,HangMugs,iid,35,36,200,0.3333,0,0,image_cohort_extension
+cosmos3,Cosmos3,HangMugs,ood_camera,35,36,200,0.3333,0,0,image_cohort_extension
+cosmos3,Cosmos3,HangMugs,iid,36,37,200,0.6667,0,0,image_cohort_extension
+cosmos3,Cosmos3,HangMugs,ood_camera,36,37,200,0.6667,0,0,image_cohort_extension
+cosmos3,Cosmos3,HangMugs,iid,38,39,300,0.6667,0,0,image_cohort_extension
+cosmos3,Cosmos3,HangMugs,ood_camera,38,39,300,0.0,0,0,image_cohort_extension
+cosmos3,Cosmos3,HangMugs,iid,39,40,300,0.6667,0,0,image_cohort_extension
+cosmos3,Cosmos3,HangMugs,ood_camera,39,40,300,0.6667,0,0,image_cohort_extension
+cosmos3,Cosmos3,HangMugs,iid,44,45,100,0.6667,0,0,image_cohort_extension
+cosmos3,Cosmos3,HangMugs,ood_camera,44,45,100,0.6667,0,0,image_cohort_extension
+cosmos3,Cosmos3,HangMugs,iid,46,47,100,0.6667,0,0,image_cohort_extension
+cosmos3,Cosmos3,HangMugs,ood_camera,46,47,100,0.1667,0,0,image_cohort_extension
+cosmos3,Cosmos3,CleanUpSpill,iid,1,2,100,0.8,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,ood_camera,1,2,100,0.4,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,iid,3,4,300,0.8,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,ood_camera,3,4,300,0.0,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,iid,4,5,200,0.8,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,ood_camera,4,5,200,0.0,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,iid,5,6,300,0.8,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,ood_camera,5,6,300,0.6,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,iid,8,9,100,0.8,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,ood_camera,8,9,100,0.6,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,iid,9,10,100,0.6,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,ood_camera,9,10,100,0.8,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,iid,10,11,300,0.6,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,ood_camera,10,11,300,0.4,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,iid,11,12,300,0.6,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,ood_camera,11,12,300,0.4,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,iid,12,13,200,0.6,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,ood_camera,12,13,200,0.2,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,iid,15,16,300,0.8,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,ood_camera,15,16,300,0.0,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,iid,16,17,200,0.4,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,ood_camera,16,17,200,0.6,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,iid,17,18,200,0.2,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,ood_camera,17,18,200,0.4,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,iid,18,19,100,0.6,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,ood_camera,18,19,100,0.6,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,iid,21,22,100,0.4,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,ood_camera,21,22,100,0.4,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,iid,22,23,300,0.6,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,ood_camera,22,23,300,0.0,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,iid,23,24,100,0.8,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,ood_camera,23,24,100,0.6,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,iid,25,26,100,0.8,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,ood_camera,25,26,100,0.8,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,iid,27,28,200,0.8,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,ood_camera,27,28,200,0.6,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,iid,28,29,300,0.8,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,ood_camera,28,29,300,0.2,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,iid,29,30,100,0.6,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,ood_camera,29,30,100,0.8,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,iid,30,31,100,0.8,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,ood_camera,30,31,100,0.8,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,iid,32,33,100,0.4,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,ood_camera,32,33,100,0.2,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,iid,33,34,300,0.4,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,ood_camera,33,34,300,0.6,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,iid,34,35,300,0.8,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,ood_camera,34,35,300,0.0,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,iid,36,37,100,0.4,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,ood_camera,36,37,100,0.2,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,iid,37,38,100,0.8,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,ood_camera,37,38,100,0.8,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,iid,38,39,200,0.6,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,ood_camera,38,39,200,0.2,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,iid,39,40,200,0.6,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,ood_camera,39,40,200,0.6,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,iid,42,43,300,0.8,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,ood_camera,42,43,300,0.0,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,iid,43,44,300,0.8,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,ood_camera,43,44,300,0.2,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,iid,44,45,300,0.6,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,ood_camera,44,45,300,0.2,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,iid,45,46,300,0.8,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,ood_camera,45,46,300,0.2,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,iid,46,47,200,0.8,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,ood_camera,46,47,200,0.0,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,iid,48,49,100,0.6,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,ood_camera,48,49,100,0.2,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,iid,49,50,200,0.8,0,0,image_replacement
+cosmos3,Cosmos3,CleanUpSpill,ood_camera,49,50,200,0.4,0,0,image_replacement
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,iid,0,1,300,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,ood_camera,0,1,300,0.6,0,1,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,iid,1,2,200,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,ood_camera,1,2,200,0.6,0,1,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,iid,2,3,300,0.6,0,1,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,ood_camera,2,3,300,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,iid,3,4,200,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,ood_camera,3,4,200,0.6,0,0,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,iid,4,5,200,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,ood_camera,4,5,200,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,iid,5,6,300,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,ood_camera,5,6,300,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,iid,6,7,200,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,ood_camera,6,7,200,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,iid,7,8,200,0.6,0,0,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,ood_camera,7,8,200,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,iid,8,9,200,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,ood_camera,8,9,200,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,iid,9,10,200,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,ood_camera,9,10,200,0.6,0,0,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,iid,10,11,300,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,ood_camera,10,11,300,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,iid,11,12,100,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,ood_camera,11,12,100,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,iid,12,13,100,0.6,0,1,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,ood_camera,12,13,100,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,iid,13,14,200,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,ood_camera,13,14,200,0.6,0,0,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,iid,14,15,200,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,ood_camera,14,15,200,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,iid,15,16,300,0.6,0,0,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,ood_camera,15,16,300,0.6,0,1,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,iid,16,17,100,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,ood_camera,16,17,100,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,iid,17,18,300,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,ood_camera,17,18,300,0.6,0,0,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,iid,18,19,200,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,ood_camera,18,19,200,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,iid,19,20,200,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,ood_camera,19,20,200,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,iid,20,21,100,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,ood_camera,20,21,100,0.6,0,1,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,iid,21,22,100,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,ood_camera,21,22,100,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,iid,22,23,200,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,ood_camera,22,23,200,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,iid,23,24,100,0.0,0,0,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,ood_camera,23,24,100,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,iid,24,25,100,0.6,0,0,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,ood_camera,24,25,100,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,iid,25,26,300,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,ood_camera,25,26,300,0.6,0,0,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,iid,26,27,100,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,ood_camera,26,27,100,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,iid,27,28,100,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,ood_camera,27,28,100,0.6,0,0,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,iid,28,29,100,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,ood_camera,28,29,100,0.6,0,0,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,iid,29,30,300,0.6,0,1,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,ood_camera,29,30,300,0.6,0,1,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,iid,30,31,300,0.6,0,0,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,ood_camera,30,31,300,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,iid,31,32,300,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,ood_camera,31,32,300,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,iid,32,33,300,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,ood_camera,32,33,300,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,iid,33,34,100,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,ood_camera,33,34,100,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,iid,34,35,100,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,PlaceTeaBagInTeapot,ood_camera,34,35,100,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,iid,0,1,300,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,ood_camera,0,1,300,0.9167,0,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,iid,1,2,200,0.9444,0,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,ood_camera,1,2,200,0.7778,0,0,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,iid,2,3,100,0.9167,0,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,ood_camera,2,3,100,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,iid,3,4,300,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,ood_camera,3,4,300,0.3333,0,0,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,iid,4,5,200,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,ood_camera,4,5,200,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,iid,5,6,100,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,ood_camera,5,6,100,0.8333,0,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,iid,6,7,300,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,ood_camera,6,7,300,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,iid,7,8,100,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,ood_camera,7,8,100,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,iid,8,9,300,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,ood_camera,8,9,300,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,iid,9,10,100,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,ood_camera,9,10,100,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,iid,10,11,200,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,ood_camera,10,11,200,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,iid,11,12,300,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,ood_camera,11,12,300,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,iid,12,13,100,0.8333,0,0,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,ood_camera,12,13,100,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,iid,13,14,200,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,ood_camera,13,14,200,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,iid,14,15,200,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,ood_camera,14,15,200,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,iid,15,16,300,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,ood_camera,15,16,300,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,iid,16,17,100,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,ood_camera,16,17,100,0.6667,0,0,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,iid,17,18,100,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,ood_camera,17,18,100,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,iid,18,19,200,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,ood_camera,18,19,200,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,iid,19,20,200,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,ood_camera,19,20,200,0.8333,0,0,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,iid,20,21,100,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,ood_camera,20,21,100,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,iid,21,22,300,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,ood_camera,21,22,300,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,iid,22,23,100,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,ood_camera,22,23,100,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,iid,23,24,300,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,ood_camera,23,24,300,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,iid,24,25,200,0.0,0,0,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,ood_camera,24,25,200,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,iid,25,26,200,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,ood_camera,25,26,200,0.8333,0,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,iid,26,27,200,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,ood_camera,26,27,200,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,iid,27,28,100,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,ood_camera,27,28,100,0.9444,0,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,iid,28,29,100,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,ood_camera,28,29,100,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,iid,29,30,300,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,ood_camera,29,30,300,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,iid,30,31,100,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,ood_camera,30,31,100,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,iid,31,32,300,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,ood_camera,31,32,300,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,iid,32,33,300,0.9167,0,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,ood_camera,32,33,300,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,iid,33,34,200,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,ood_camera,33,34,200,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,iid,34,35,200,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,SortUtensils,ood_camera,34,35,200,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,HangMugs,iid,0,1,100,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,HangMugs,ood_camera,0,1,100,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,HangMugs,iid,1,2,200,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,HangMugs,ood_camera,1,2,200,0.6667,0,0,historical_radius
+aspire62_high,ASPIRE high,HangMugs,iid,2,3,100,0.3333,0,0,historical_radius
+aspire62_high,ASPIRE high,HangMugs,ood_camera,2,3,100,0.5,0,0,historical_radius
+aspire62_high,ASPIRE high,HangMugs,iid,3,4,300,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,HangMugs,ood_camera,3,4,300,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,HangMugs,iid,4,5,200,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,HangMugs,ood_camera,4,5,200,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,HangMugs,iid,5,6,100,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,HangMugs,ood_camera,5,6,100,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,HangMugs,iid,6,7,200,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,HangMugs,ood_camera,6,7,200,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,HangMugs,iid,7,8,300,0.6667,0,0,historical_radius
+aspire62_high,ASPIRE high,HangMugs,ood_camera,7,8,300,0.6667,0,0,historical_radius
+aspire62_high,ASPIRE high,HangMugs,iid,8,9,100,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,HangMugs,ood_camera,8,9,100,0.6667,0,0,historical_radius
+aspire62_high,ASPIRE high,HangMugs,iid,9,10,300,0.6667,0,0,historical_radius
+aspire62_high,ASPIRE high,HangMugs,ood_camera,9,10,300,0.6667,0,0,historical_radius
+aspire62_high,ASPIRE high,HangMugs,iid,10,11,200,0.8889,0,0,historical_radius
+aspire62_high,ASPIRE high,HangMugs,ood_camera,10,11,200,0.6667,0,0,historical_radius
+aspire62_high,ASPIRE high,HangMugs,iid,11,12,200,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,HangMugs,ood_camera,11,12,200,0.8333,0,0,historical_radius
+aspire62_high,ASPIRE high,HangMugs,iid,12,13,100,0.6667,0,0,historical_radius
+aspire62_high,ASPIRE high,HangMugs,ood_camera,12,13,100,0.6667,0,0,historical_radius
+aspire62_high,ASPIRE high,HangMugs,iid,13,14,300,0.3333,0,0,historical_radius
+aspire62_high,ASPIRE high,HangMugs,ood_camera,13,14,300,0.3333,0,0,historical_radius
+aspire62_high,ASPIRE high,HangMugs,iid,14,15,300,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,HangMugs,ood_camera,14,15,300,0.6667,0,0,historical_radius
+aspire62_high,ASPIRE high,HangMugs,iid,15,16,200,0.3333,0,0,historical_radius
+aspire62_high,ASPIRE high,HangMugs,ood_camera,15,16,200,0.3333,0,0,historical_radius
+aspire62_high,ASPIRE high,HangMugs,iid,16,17,200,0.6667,0,0,historical_radius
+aspire62_high,ASPIRE high,HangMugs,ood_camera,16,17,200,0.6667,0,0,historical_radius
+aspire62_high,ASPIRE high,HangMugs,iid,17,18,300,0.8889,0,0,historical_radius
+aspire62_high,ASPIRE high,HangMugs,ood_camera,17,18,300,0.4444,0,0,historical_radius
+aspire62_high,ASPIRE high,HangMugs,iid,18,19,200,0.8333,0,0,historical_radius
+aspire62_high,ASPIRE high,HangMugs,ood_camera,18,19,200,0.8333,0,0,historical_radius
+aspire62_high,ASPIRE high,HangMugs,iid,19,20,100,0.4444,0,0,historical_radius
+aspire62_high,ASPIRE high,HangMugs,ood_camera,19,20,100,0.6667,0,0,historical_radius
+aspire62_high,ASPIRE high,HangMugs,iid,20,21,300,0.6667,0,0,historical_radius
+aspire62_high,ASPIRE high,HangMugs,ood_camera,20,21,300,0.6667,0,0,historical_radius
+aspire62_high,ASPIRE high,HangMugs,iid,21,22,100,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,HangMugs,ood_camera,21,22,100,1.0,1,0,historical_radius
+aspire62_high,ASPIRE high,HangMugs,iid,22,23,100,0.8889,0,0,historical_radius
+aspire62_high,ASPIRE high,HangMugs,ood_camera,22,23,100,0.0,0,0,historical_radius
+aspire62_high,ASPIRE high,HangMugs,iid,23,24,300,0.6667,0,0,historical_radius
+aspire62_high,ASPIRE high,HangMugs,ood_camera,23,24,300,0.6667,0,0,historical_radius
+aspire62_high,ASPIRE high,HangMugs,iid,24,25,200,0.3333,0,0,historical_radius
+aspire62_high,ASPIRE high,HangMugs,ood_camera,24,25,200,0.3333,0,0,historical_radius
+aspire62_high,ASPIRE high,HangMugs,iid,25,26,100,0.0,0,0,historical_radius
+aspire62_high,ASPIRE high,HangMugs,ood_camera,25,26,100,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,HangMugs,iid,26,27,100,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,HangMugs,ood_camera,26,27,100,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,HangMugs,iid,27,28,300,0.3333,0,0,historical_radius
+aspire62_high,ASPIRE high,HangMugs,ood_camera,27,28,300,0.8333,0,0,historical_radius
+aspire62_high,ASPIRE high,HangMugs,iid,28,29,100,0.6667,0,0,historical_radius
+aspire62_high,ASPIRE high,HangMugs,ood_camera,28,29,100,0.6667,0,0,historical_radius
+aspire62_high,ASPIRE high,HangMugs,iid,29,30,100,0.6667,0,0,historical_radius
+aspire62_high,ASPIRE high,HangMugs,ood_camera,29,30,100,0.6667,0,0,historical_radius
+aspire62_high,ASPIRE high,HangMugs,iid,30,31,300,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,HangMugs,ood_camera,30,31,300,0.6667,0,0,historical_radius
+aspire62_high,ASPIRE high,HangMugs,iid,31,32,300,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,HangMugs,ood_camera,31,32,300,0.6667,0,0,historical_radius
+aspire62_high,ASPIRE high,HangMugs,iid,32,33,200,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,HangMugs,ood_camera,32,33,200,0.6667,0,0,historical_radius
+aspire62_high,ASPIRE high,HangMugs,iid,33,34,200,0.6667,0,0,historical_radius
+aspire62_high,ASPIRE high,HangMugs,ood_camera,33,34,200,0.8333,0,0,historical_radius
+aspire62_high,ASPIRE high,HangMugs,iid,34,35,200,0.8889,0,0,historical_radius
+aspire62_high,ASPIRE high,HangMugs,ood_camera,34,35,200,0.2222,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,iid,0,1,100,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,ood_camera,0,1,100,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,iid,1,2,100,0.0,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,ood_camera,1,2,100,0.0,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,iid,2,3,200,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,ood_camera,2,3,200,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,iid,3,4,300,0.0,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,ood_camera,3,4,300,0.0,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,iid,4,5,200,0.0,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,ood_camera,4,5,200,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,iid,5,6,300,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,ood_camera,5,6,300,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,iid,6,7,200,0.0,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,ood_camera,6,7,200,0.6,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,iid,7,8,200,1.0,1,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,ood_camera,7,8,200,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,iid,8,9,100,1.0,1,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,ood_camera,8,9,100,0.4,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,iid,9,10,100,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,ood_camera,9,10,100,0.0,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,iid,10,11,300,0.0,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,ood_camera,10,11,300,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,iid,11,12,300,0.0,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,ood_camera,11,12,300,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,iid,12,13,200,0.0,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,ood_camera,12,13,200,1.0,1,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,iid,13,14,300,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,ood_camera,13,14,300,1.0,1,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,iid,14,15,200,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,ood_camera,14,15,200,0.6,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,iid,15,16,300,0.0,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,ood_camera,15,16,300,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,iid,16,17,200,1.0,1,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,ood_camera,16,17,200,0.0,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,iid,17,18,200,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,ood_camera,17,18,200,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,iid,18,19,100,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,ood_camera,18,19,100,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,iid,19,20,200,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,ood_camera,19,20,200,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,iid,20,21,300,0.0,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,ood_camera,20,21,300,0.8,0,1,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,iid,21,22,100,0.0,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,ood_camera,21,22,100,0.0,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,iid,22,23,300,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,ood_camera,22,23,300,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,iid,23,24,100,0.0,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,ood_camera,23,24,100,1.0,1,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,iid,24,25,200,0.0,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,ood_camera,24,25,200,0.0,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,iid,25,26,100,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,ood_camera,25,26,100,0.0,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,iid,26,27,200,0.0,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,ood_camera,26,27,200,0.0,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,iid,27,28,200,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,ood_camera,27,28,200,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,iid,28,29,300,1.0,1,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,ood_camera,28,29,300,0.6,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,iid,29,30,100,0.0,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,ood_camera,29,30,100,0.0,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,iid,30,31,100,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,ood_camera,30,31,100,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,iid,31,32,100,0.0,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,ood_camera,31,32,100,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,iid,32,33,100,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,ood_camera,32,33,100,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,iid,33,34,300,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,ood_camera,33,34,300,1.0,1,1,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,iid,34,35,300,0.8,0,0,historical_radius
+aspire62_high,ASPIRE high,CleanUpSpill,ood_camera,34,35,300,0.8,0,0,historical_radius
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,iid,0,1,300,0.8,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,ood_camera,0,1,300,0.0,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,iid,1,2,200,0.8,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,ood_camera,1,2,200,0.6,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,iid,2,3,300,0.8,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,ood_camera,2,3,300,0.6,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,iid,3,4,200,0.8,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,ood_camera,3,4,200,0.4,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,iid,4,5,200,0.8,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,ood_camera,4,5,200,0.8,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,iid,5,6,300,0.6,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,ood_camera,5,6,300,0.8,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,iid,6,7,200,0.6,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,ood_camera,6,7,200,0.6,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,iid,7,8,200,0.8,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,ood_camera,7,8,200,0.8,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,iid,8,9,200,0.8,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,ood_camera,8,9,200,0.4,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,iid,9,10,200,0.8,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,ood_camera,9,10,200,0.2,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,iid,10,11,300,0.8,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,ood_camera,10,11,300,0.4,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,iid,11,12,100,0.4,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,ood_camera,11,12,100,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,iid,12,13,100,0.8,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,ood_camera,12,13,100,0.6,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,iid,13,14,200,0.8,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,ood_camera,13,14,200,0.4,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,iid,14,15,200,0.8,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,ood_camera,14,15,200,0.6,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,iid,15,16,300,0.8,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,ood_camera,15,16,300,0.6,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,iid,16,17,100,0.8,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,ood_camera,16,17,100,0.6,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,iid,17,18,300,0.8,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,ood_camera,17,18,300,0.6,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,iid,18,19,200,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,ood_camera,18,19,200,0.2,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,iid,19,20,200,0.6,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,ood_camera,19,20,200,0.8,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,iid,20,21,100,0.6,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,ood_camera,20,21,100,0.6,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,iid,21,22,100,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,ood_camera,21,22,100,0.6,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,iid,22,23,200,0.8,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,ood_camera,22,23,200,0.8,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,iid,23,24,100,0.8,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,ood_camera,23,24,100,0.0,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,iid,24,25,100,0.8,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,ood_camera,24,25,100,0.4,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,iid,25,26,300,0.8,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,ood_camera,25,26,300,0.6,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,iid,28,29,100,0.6,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,ood_camera,28,29,100,0.8,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,iid,29,30,300,0.8,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,ood_camera,29,30,300,0.4,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,iid,30,31,300,0.8,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,ood_camera,30,31,300,0.6,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,iid,33,34,100,0.6,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,ood_camera,33,34,100,0.4,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,iid,34,35,100,0.8,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,ood_camera,34,35,100,0.8,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,iid,43,44,100,0.6,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,ood_camera,43,44,100,0.6,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,iid,46,47,100,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,ood_camera,46,47,100,0.8,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,iid,47,48,300,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,ood_camera,47,48,300,0.4,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,iid,48,49,200,0.8,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,PlaceTeaBagInTeapot,ood_camera,48,49,200,0.6,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,iid,2,3,100,0.9167,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,ood_camera,2,3,100,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,iid,3,4,300,0.75,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,ood_camera,3,4,300,0.0,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,iid,5,6,100,0.0,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,ood_camera,5,6,100,0.8333,0,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,iid,6,7,300,0.3333,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,ood_camera,6,7,300,0.6667,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,iid,8,9,300,0.7778,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,ood_camera,8,9,300,0.0,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,iid,9,10,100,0.6667,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,ood_camera,9,10,100,0.8333,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,iid,10,11,200,0.8333,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,ood_camera,10,11,200,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,iid,11,12,300,0.9167,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,ood_camera,11,12,300,0.5833,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,iid,12,13,100,0.1667,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,ood_camera,12,13,100,0.75,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,iid,13,14,200,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,ood_camera,13,14,200,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,iid,14,15,200,0.0833,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,ood_camera,14,15,200,0.1667,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,iid,16,17,100,0.8333,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,ood_camera,16,17,100,0.3333,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,iid,17,18,100,0.8333,0,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,ood_camera,17,18,100,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,iid,18,19,200,0.3333,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,ood_camera,18,19,200,0.0,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,iid,19,20,200,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,ood_camera,19,20,200,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,iid,20,21,100,0.7778,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,ood_camera,20,21,100,0.7778,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,iid,21,22,300,0.8333,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,ood_camera,21,22,300,0.0,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,iid,22,23,100,0.8333,0,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,ood_camera,22,23,100,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,iid,25,26,200,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,ood_camera,25,26,200,0.8333,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,iid,26,27,200,0.8333,0,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,ood_camera,26,27,200,0.0,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,iid,27,28,100,0.7778,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,ood_camera,27,28,100,0.8333,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,iid,29,30,300,0.0,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,ood_camera,29,30,300,0.3333,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,iid,31,32,300,0.8333,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,ood_camera,31,32,300,0.6667,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,iid,32,33,300,0.8333,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,ood_camera,32,33,300,0.75,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,iid,34,35,200,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,ood_camera,34,35,200,0.0,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,iid,35,36,200,0.9167,0,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,ood_camera,35,36,200,0.0,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,iid,36,37,300,0.9444,0,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,ood_camera,36,37,300,0.0,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,iid,41,42,100,0.0833,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,ood_camera,41,42,100,0.8333,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,iid,42,43,100,0.8333,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,ood_camera,42,43,100,0.6667,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,iid,43,44,200,0.8333,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,ood_camera,43,44,200,0.0833,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,iid,44,45,200,0.8333,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,ood_camera,44,45,200,0.0,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,iid,45,46,100,0.8333,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,ood_camera,45,46,100,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,iid,46,47,300,0.8333,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,ood_camera,46,47,300,0.0,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,iid,47,48,100,0.8333,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,ood_camera,47,48,100,0.8333,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,iid,49,50,300,0.8889,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,SortUtensils,ood_camera,49,50,300,0.1111,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,iid,0,1,100,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,ood_camera,0,1,100,0.6667,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,iid,1,2,200,0.6667,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,ood_camera,1,2,200,0.6667,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,iid,2,3,100,0.6667,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,ood_camera,2,3,100,0.6667,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,iid,3,4,300,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,ood_camera,3,4,300,0.6667,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,iid,4,5,200,0.6667,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,ood_camera,4,5,200,0.6667,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,iid,5,6,100,0.6667,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,ood_camera,5,6,100,0.3333,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,iid,6,7,200,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,ood_camera,6,7,200,0.6667,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,iid,7,8,300,0.6667,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,ood_camera,7,8,300,0.6667,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,iid,8,9,100,0.6667,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,ood_camera,8,9,100,0.6667,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,iid,9,10,300,0.6667,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,ood_camera,9,10,300,0.6667,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,iid,10,11,200,0.8889,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,ood_camera,10,11,200,0.2222,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,iid,11,12,200,0.6667,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,ood_camera,11,12,200,0.3333,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,iid,12,13,100,0.6667,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,ood_camera,12,13,100,0.6667,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,iid,13,14,300,0.6667,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,ood_camera,13,14,300,0.6667,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,iid,14,15,300,0.6667,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,ood_camera,14,15,300,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,iid,15,16,200,0.6667,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,ood_camera,15,16,200,0.6667,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,iid,16,17,200,0.6667,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,ood_camera,16,17,200,0.3333,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,iid,17,18,300,0.3333,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,ood_camera,17,18,300,0.2222,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,iid,18,19,200,0.3333,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,ood_camera,18,19,200,0.5,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,iid,19,20,100,0.4444,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,ood_camera,19,20,100,0.3333,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,iid,20,21,300,0.6667,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,ood_camera,20,21,300,0.6667,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,iid,21,22,100,0.6667,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,ood_camera,21,22,100,0.6667,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,iid,22,23,100,0.6667,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,ood_camera,22,23,100,0.7778,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,iid,23,24,300,0.6667,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,ood_camera,23,24,300,0.6667,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,iid,24,25,200,0.5,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,ood_camera,24,25,200,0.0,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,iid,25,26,100,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,ood_camera,25,26,100,0.6667,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,iid,27,28,300,0.6667,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,ood_camera,27,28,300,0.1667,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,iid,32,33,200,0.6667,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,ood_camera,32,33,200,0.6667,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,iid,34,35,200,0.2222,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,ood_camera,34,35,200,0.4444,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,iid,35,36,200,0.6667,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,ood_camera,35,36,200,0.6667,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,iid,36,37,200,0.6667,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,ood_camera,36,37,200,0.6667,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,iid,38,39,300,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,ood_camera,38,39,300,0.6667,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,iid,39,40,300,0.3333,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,ood_camera,39,40,300,0.6667,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,iid,44,45,100,0.6667,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,ood_camera,44,45,100,0.1667,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,iid,46,47,100,0.8333,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,HangMugs,ood_camera,46,47,100,0.6667,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,iid,1,2,100,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,ood_camera,1,2,100,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,iid,3,4,300,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,ood_camera,3,4,300,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,iid,4,5,200,0.8,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,ood_camera,4,5,200,0.4,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,iid,5,6,300,0.8,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,ood_camera,5,6,300,0.4,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,iid,8,9,100,0.8,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,ood_camera,8,9,100,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,iid,9,10,100,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,ood_camera,9,10,100,0.8,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,iid,10,11,300,0.6,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,ood_camera,10,11,300,0.4,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,iid,11,12,300,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,ood_camera,11,12,300,0.6,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,iid,12,13,200,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,ood_camera,12,13,200,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,iid,15,16,300,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,ood_camera,15,16,300,0.0,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,iid,16,17,200,0.8,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,ood_camera,16,17,200,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,iid,17,18,200,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,ood_camera,17,18,200,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,iid,18,19,100,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,ood_camera,18,19,100,0.8,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,iid,21,22,100,0.8,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,ood_camera,21,22,100,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,iid,22,23,300,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,ood_camera,22,23,300,0.2,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,iid,23,24,100,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,ood_camera,23,24,100,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,iid,25,26,100,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,ood_camera,25,26,100,0.8,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,iid,27,28,200,0.8,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,ood_camera,27,28,200,0.8,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,iid,28,29,300,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,ood_camera,28,29,300,0.6,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,iid,29,30,100,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,ood_camera,29,30,100,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,iid,30,31,100,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,ood_camera,30,31,100,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,iid,32,33,100,0.8,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,ood_camera,32,33,100,0.8,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,iid,33,34,300,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,ood_camera,33,34,300,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,iid,34,35,300,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,ood_camera,34,35,300,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,iid,36,37,100,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,ood_camera,36,37,100,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,iid,37,38,100,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,ood_camera,37,38,100,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,iid,38,39,200,0.8,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,ood_camera,38,39,200,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,iid,39,40,200,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,ood_camera,39,40,200,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,iid,42,43,300,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,ood_camera,42,43,300,0.6,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,iid,43,44,300,0.8,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,ood_camera,43,44,300,0.6,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,iid,44,45,300,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,ood_camera,44,45,300,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,iid,45,46,300,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,ood_camera,45,46,300,0.8,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,iid,46,47,200,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,ood_camera,46,47,200,1.0,1,1,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,iid,48,49,100,0.8,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,ood_camera,48,49,100,0.8,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,iid,49,50,200,0.8,0,0,flexpi_rgb_replacement
+flexpi_rgb,Flex-π RGB,CleanUpSpill,ood_camera,49,50,200,1.0,1,1,flexpi_rgb_replacement
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,iid,0,1,300,0.8,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,ood_camera,0,1,300,0.8,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,iid,1,2,200,0.6,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,ood_camera,1,2,200,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,iid,2,3,300,0.2,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,ood_camera,2,3,300,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,iid,3,4,200,0.2,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,ood_camera,3,4,200,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,iid,4,5,200,0.6,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,ood_camera,4,5,200,0.8,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,iid,5,6,300,0.8,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,ood_camera,5,6,300,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,iid,6,7,200,0.0,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,ood_camera,6,7,200,0.2,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,iid,7,8,200,0.4,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,ood_camera,7,8,200,0.2,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,iid,8,9,200,0.6,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,ood_camera,8,9,200,0.6,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,iid,9,10,200,1.0,1,1,aspire_nominal_reference
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,ood_camera,9,10,200,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,iid,10,11,300,0.0,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,ood_camera,10,11,300,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,iid,11,12,100,0.8,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,ood_camera,11,12,100,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,iid,12,13,100,0.8,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,ood_camera,12,13,100,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,iid,13,14,200,0.8,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,ood_camera,13,14,200,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,iid,14,15,200,0.2,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,ood_camera,14,15,200,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,iid,15,16,300,0.8,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,ood_camera,15,16,300,0.8,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,iid,16,17,100,0.8,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,ood_camera,16,17,100,0.8,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,iid,17,18,300,1.0,1,1,aspire_nominal_reference
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,ood_camera,17,18,300,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,iid,18,19,200,0.8,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,ood_camera,18,19,200,0.8,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,iid,19,20,200,0.8,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,ood_camera,19,20,200,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,iid,20,21,100,0.8,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,ood_camera,20,21,100,0.8,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,iid,21,22,100,0.8,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,ood_camera,21,22,100,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,iid,22,23,200,1.0,1,1,aspire_nominal_reference
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,ood_camera,22,23,200,0.8,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,iid,23,24,100,0.8,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,ood_camera,23,24,100,0.6,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,iid,24,25,100,0.8,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,ood_camera,24,25,100,0.8,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,iid,25,26,300,0.6,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,ood_camera,25,26,300,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,iid,28,29,100,0.6,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,ood_camera,28,29,100,0.2,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,iid,29,30,300,0.2,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,ood_camera,29,30,300,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,iid,30,31,300,0.6,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,ood_camera,30,31,300,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,iid,33,34,100,0.6,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,ood_camera,33,34,100,0.6,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,iid,34,35,100,0.2,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,ood_camera,34,35,100,0.6,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,iid,43,44,100,0.8,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,ood_camera,43,44,100,0.6,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,iid,46,47,100,0.6,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,ood_camera,46,47,100,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,iid,47,48,300,0.0,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,ood_camera,47,48,300,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,iid,48,49,200,0.8,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,PlaceTeaBagInTeapot,ood_camera,48,49,200,0.8,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,SortUtensils,iid,2,3,100,1.0,1,1,aspire_nominal_reference
+aspire62_low,ASPIRE low,SortUtensils,ood_camera,2,3,100,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,SortUtensils,iid,3,4,300,0.0,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,SortUtensils,ood_camera,3,4,300,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,SortUtensils,iid,5,6,100,0.0,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,SortUtensils,ood_camera,5,6,100,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,SortUtensils,iid,6,7,300,1.0,1,1,aspire_nominal_reference
+aspire62_low,ASPIRE low,SortUtensils,ood_camera,6,7,300,1.0,1,1,aspire_ood_replacement
+aspire62_low,ASPIRE low,SortUtensils,iid,8,9,300,0.0,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,SortUtensils,ood_camera,8,9,300,0.3333,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,SortUtensils,iid,9,10,100,1.0,1,1,aspire_nominal_reference
+aspire62_low,ASPIRE low,SortUtensils,ood_camera,9,10,100,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,SortUtensils,iid,10,11,200,1.0,1,1,aspire_nominal_reference
+aspire62_low,ASPIRE low,SortUtensils,ood_camera,10,11,200,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,SortUtensils,iid,11,12,300,0.0,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,SortUtensils,ood_camera,11,12,300,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,SortUtensils,iid,12,13,100,0.1667,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,SortUtensils,ood_camera,12,13,100,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,SortUtensils,iid,13,14,200,1.0,1,1,aspire_nominal_reference
+aspire62_low,ASPIRE low,SortUtensils,ood_camera,13,14,200,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,SortUtensils,iid,14,15,200,0.0,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,SortUtensils,ood_camera,14,15,200,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,SortUtensils,iid,16,17,100,1.0,1,1,aspire_nominal_reference
+aspire62_low,ASPIRE low,SortUtensils,ood_camera,16,17,100,0.6667,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,SortUtensils,iid,17,18,100,0.3333,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,SortUtensils,ood_camera,17,18,100,1.0,1,1,aspire_ood_replacement
+aspire62_low,ASPIRE low,SortUtensils,iid,18,19,200,0.0833,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,SortUtensils,ood_camera,18,19,200,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,SortUtensils,iid,19,20,200,1.0,1,1,aspire_nominal_reference
+aspire62_low,ASPIRE low,SortUtensils,ood_camera,19,20,200,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,SortUtensils,iid,20,21,100,0.1111,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,SortUtensils,ood_camera,20,21,100,0.1111,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,SortUtensils,iid,21,22,300,1.0,1,1,aspire_nominal_reference
+aspire62_low,ASPIRE low,SortUtensils,ood_camera,21,22,300,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,SortUtensils,iid,22,23,100,0.3333,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,SortUtensils,ood_camera,22,23,100,0.3333,0,1,aspire_ood_replacement
+aspire62_low,ASPIRE low,SortUtensils,iid,25,26,200,1.0,1,1,aspire_nominal_reference
+aspire62_low,ASPIRE low,SortUtensils,ood_camera,25,26,200,1.0,1,1,aspire_ood_replacement
+aspire62_low,ASPIRE low,SortUtensils,iid,26,27,200,1.0,1,1,aspire_nominal_reference
+aspire62_low,ASPIRE low,SortUtensils,ood_camera,26,27,200,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,SortUtensils,iid,27,28,100,0.6667,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,SortUtensils,ood_camera,27,28,100,0.3333,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,SortUtensils,iid,29,30,300,1.0,1,1,aspire_nominal_reference
+aspire62_low,ASPIRE low,SortUtensils,ood_camera,29,30,300,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,SortUtensils,iid,31,32,300,0.3333,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,SortUtensils,ood_camera,31,32,300,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,SortUtensils,iid,32,33,300,1.0,1,1,aspire_nominal_reference
+aspire62_low,ASPIRE low,SortUtensils,ood_camera,32,33,300,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,SortUtensils,iid,34,35,200,1.0,1,1,aspire_nominal_reference
+aspire62_low,ASPIRE low,SortUtensils,ood_camera,34,35,200,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,SortUtensils,iid,35,36,200,0.0,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,SortUtensils,ood_camera,35,36,200,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,SortUtensils,iid,36,37,300,0.0,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,SortUtensils,ood_camera,36,37,300,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,SortUtensils,iid,41,42,100,0.1667,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,SortUtensils,ood_camera,41,42,100,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,SortUtensils,iid,42,43,100,1.0,1,1,aspire_nominal_reference
+aspire62_low,ASPIRE low,SortUtensils,ood_camera,42,43,100,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,SortUtensils,iid,43,44,200,0.0,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,SortUtensils,ood_camera,43,44,200,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,SortUtensils,iid,44,45,200,0.8333,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,SortUtensils,ood_camera,44,45,200,0.3333,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,SortUtensils,iid,45,46,100,1.0,1,1,aspire_nominal_reference
+aspire62_low,ASPIRE low,SortUtensils,ood_camera,45,46,100,0.1667,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,SortUtensils,iid,46,47,300,1.0,1,1,aspire_nominal_reference
+aspire62_low,ASPIRE low,SortUtensils,ood_camera,46,47,300,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,SortUtensils,iid,47,48,100,1.0,1,1,aspire_nominal_reference
+aspire62_low,ASPIRE low,SortUtensils,ood_camera,47,48,100,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,SortUtensils,iid,49,50,300,0.1111,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,SortUtensils,ood_camera,49,50,300,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,HangMugs,iid,0,1,100,0.3333,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,HangMugs,ood_camera,0,1,100,1.0,1,1,aspire_ood_replacement
+aspire62_low,ASPIRE low,HangMugs,iid,1,2,200,0.6667,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,HangMugs,ood_camera,1,2,200,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,HangMugs,iid,2,3,100,0.1667,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,HangMugs,ood_camera,2,3,100,0.6667,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,HangMugs,iid,3,4,300,0.6667,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,HangMugs,ood_camera,3,4,300,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,HangMugs,iid,4,5,200,0.0,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,HangMugs,ood_camera,4,5,200,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,HangMugs,iid,5,6,100,0.0,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,HangMugs,ood_camera,5,6,100,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,HangMugs,iid,6,7,200,0.0,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,HangMugs,ood_camera,6,7,200,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,HangMugs,iid,7,8,300,0.6667,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,HangMugs,ood_camera,7,8,300,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,HangMugs,iid,8,9,100,0.0,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,HangMugs,ood_camera,8,9,100,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,HangMugs,iid,9,10,300,0.6667,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,HangMugs,ood_camera,9,10,300,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,HangMugs,iid,10,11,200,0.1111,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,HangMugs,ood_camera,10,11,200,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,HangMugs,iid,11,12,200,0.3333,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,HangMugs,ood_camera,11,12,200,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,HangMugs,iid,12,13,100,0.6667,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,HangMugs,ood_camera,12,13,100,0.6667,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,HangMugs,iid,13,14,300,0.3333,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,HangMugs,ood_camera,13,14,300,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,HangMugs,iid,14,15,300,0.0,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,HangMugs,ood_camera,14,15,300,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,HangMugs,iid,15,16,200,0.3333,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,HangMugs,ood_camera,15,16,200,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,HangMugs,iid,16,17,200,0.6667,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,HangMugs,ood_camera,16,17,200,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,HangMugs,iid,17,18,300,0.5556,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,HangMugs,ood_camera,17,18,300,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,HangMugs,iid,18,19,200,0.0,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,HangMugs,ood_camera,18,19,200,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,HangMugs,iid,19,20,100,0.2222,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,HangMugs,ood_camera,19,20,100,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,HangMugs,iid,20,21,300,0.6667,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,HangMugs,ood_camera,20,21,300,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,HangMugs,iid,21,22,100,0.6667,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,HangMugs,ood_camera,21,22,100,0.6667,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,HangMugs,iid,22,23,100,0.2222,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,HangMugs,ood_camera,22,23,100,0.2222,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,HangMugs,iid,23,24,300,0.6667,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,HangMugs,ood_camera,23,24,300,0.6667,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,HangMugs,iid,24,25,200,0.3333,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,HangMugs,ood_camera,24,25,200,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,HangMugs,iid,25,26,100,0.0,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,HangMugs,ood_camera,25,26,100,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,HangMugs,iid,27,28,300,0.3333,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,HangMugs,ood_camera,27,28,300,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,HangMugs,iid,32,33,200,0.6667,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,HangMugs,ood_camera,32,33,200,0.6667,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,HangMugs,iid,34,35,200,0.2222,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,HangMugs,ood_camera,34,35,200,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,HangMugs,iid,35,36,200,0.5,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,HangMugs,ood_camera,35,36,200,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,HangMugs,iid,36,37,200,0.6667,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,HangMugs,ood_camera,36,37,200,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,HangMugs,iid,38,39,300,0.6667,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,HangMugs,ood_camera,38,39,300,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,HangMugs,iid,39,40,300,0.0,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,HangMugs,ood_camera,39,40,300,0.3333,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,HangMugs,iid,44,45,100,0.3333,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,HangMugs,ood_camera,44,45,100,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,HangMugs,iid,46,47,100,0.0,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,HangMugs,ood_camera,46,47,100,0.3333,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,CleanUpSpill,iid,1,2,100,0.8,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,CleanUpSpill,ood_camera,1,2,100,0.4,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,CleanUpSpill,iid,3,4,300,0.8,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,CleanUpSpill,ood_camera,3,4,300,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,CleanUpSpill,iid,4,5,200,0.8,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,CleanUpSpill,ood_camera,4,5,200,0.4,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,CleanUpSpill,iid,5,6,300,0.8,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,CleanUpSpill,ood_camera,5,6,300,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,CleanUpSpill,iid,8,9,100,0.2,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,CleanUpSpill,ood_camera,8,9,100,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,CleanUpSpill,iid,9,10,100,0.0,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,CleanUpSpill,ood_camera,9,10,100,0.8,0,1,aspire_ood_replacement
+aspire62_low,ASPIRE low,CleanUpSpill,iid,10,11,300,0.0,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,CleanUpSpill,ood_camera,10,11,300,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,CleanUpSpill,iid,11,12,300,0.0,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,CleanUpSpill,ood_camera,11,12,300,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,CleanUpSpill,iid,12,13,200,0.4,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,CleanUpSpill,ood_camera,12,13,200,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,CleanUpSpill,iid,15,16,300,0.2,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,CleanUpSpill,ood_camera,15,16,300,0.2,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,CleanUpSpill,iid,16,17,200,0.0,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,CleanUpSpill,ood_camera,16,17,200,0.6,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,CleanUpSpill,iid,17,18,200,0.0,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,CleanUpSpill,ood_camera,17,18,200,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,CleanUpSpill,iid,18,19,100,1.0,1,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,CleanUpSpill,ood_camera,18,19,100,0.8,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,CleanUpSpill,iid,21,22,100,0.6,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,CleanUpSpill,ood_camera,21,22,100,0.6,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,CleanUpSpill,iid,22,23,300,0.0,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,CleanUpSpill,ood_camera,22,23,300,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,CleanUpSpill,iid,23,24,100,0.0,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,CleanUpSpill,ood_camera,23,24,100,0.6,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,CleanUpSpill,iid,25,26,100,0.0,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,CleanUpSpill,ood_camera,25,26,100,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,CleanUpSpill,iid,27,28,200,0.8,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,CleanUpSpill,ood_camera,27,28,200,0.4,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,CleanUpSpill,iid,28,29,300,0.0,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,CleanUpSpill,ood_camera,28,29,300,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,CleanUpSpill,iid,29,30,100,0.6,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,CleanUpSpill,ood_camera,29,30,100,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,CleanUpSpill,iid,30,31,100,0.8,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,CleanUpSpill,ood_camera,30,31,100,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,CleanUpSpill,iid,32,33,100,0.0,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,CleanUpSpill,ood_camera,32,33,100,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,CleanUpSpill,iid,33,34,300,0.4,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,CleanUpSpill,ood_camera,33,34,300,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,CleanUpSpill,iid,34,35,300,0.0,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,CleanUpSpill,ood_camera,34,35,300,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,CleanUpSpill,iid,36,37,100,0.6,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,CleanUpSpill,ood_camera,36,37,100,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,CleanUpSpill,iid,37,38,100,0.0,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,CleanUpSpill,ood_camera,37,38,100,0.2,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,CleanUpSpill,iid,38,39,200,0.0,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,CleanUpSpill,ood_camera,38,39,200,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,CleanUpSpill,iid,39,40,200,0.6,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,CleanUpSpill,ood_camera,39,40,200,0.4,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,CleanUpSpill,iid,42,43,300,0.0,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,CleanUpSpill,ood_camera,42,43,300,0.8,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,CleanUpSpill,iid,43,44,300,0.4,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,CleanUpSpill,ood_camera,43,44,300,0.8,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,CleanUpSpill,iid,44,45,300,0.0,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,CleanUpSpill,ood_camera,44,45,300,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,CleanUpSpill,iid,45,46,300,0.8,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,CleanUpSpill,ood_camera,45,46,300,0.8,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,CleanUpSpill,iid,46,47,200,0.2,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,CleanUpSpill,ood_camera,46,47,200,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,CleanUpSpill,iid,48,49,100,0.8,0,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,CleanUpSpill,ood_camera,48,49,100,0.0,0,0,aspire_ood_replacement
+aspire62_low,ASPIRE low,CleanUpSpill,iid,49,50,200,1.0,1,0,aspire_nominal_reference
+aspire62_low,ASPIRE low,CleanUpSpill,ood_camera,49,50,200,0.0,0,0,aspire_ood_replacement

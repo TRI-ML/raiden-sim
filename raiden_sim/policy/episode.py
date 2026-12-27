@@ -281,6 +281,8 @@ class Episode:
         prompt: str | None = None,
         assets: str | None = None,
         client=None,
+        ego_bump: tuple[float, float] | None = None,
+        ego_bump_distribution: str = "gauss",
     ):
         from raiden_sim.assets import open_bundle
         from raiden_sim.taskspec import load_task
@@ -292,6 +294,13 @@ class Episode:
             raise ValueError(f"Unknown task {task!r}; one of {', '.join(TASKS)}")
         if renderer not in ("blender", "filament", "mujoco"):
             raise ValueError("renderer must be blender, filament or mujoco")
+        if ego_bump is not None:
+            from raiden_sim.policy.camera_noise import sample_ego_bump
+
+            sample_ego_bump(task, 0, *ego_bump, ego_bump_distribution)
+        self.ego_bump = ego_bump
+        self.ego_bump_distribution = ego_bump_distribution
+        self._ego_bump_hidden = ()
         self.station_task, self.model_name = task, model
         self.renderer, self.video, self.ood = renderer, video, ood
         self.settings = policy_clients.SETTINGS[model]
@@ -365,6 +374,36 @@ class Episode:
         )
         return station
 
+    def perturb_camera(self, seed: int) -> dict | None:
+        """Apply the task/seed's draw after placing the nominal station."""
+        if self.ego_bump is None:
+            return None
+        from types import MappingProxyType
+
+        from raiden_sim.policy.camera_noise import apply_ego_bump
+
+        # A reused episode must not inherit the previous IC's mount exclusions.
+        camera = self.world.cameras["ego_camera"]
+        camera = dataclasses.replace(
+            camera,
+            hide_geoms=tuple(
+                g for g in camera.hide_geoms if g not in self._ego_bump_hidden
+            ),
+        )
+        self.world = dataclasses.replace(
+            self.world,
+            cameras=MappingProxyType({**self.world.cameras, "ego_camera": camera}),
+        )
+        self.world, receipt = apply_ego_bump(
+            self.world,
+            self.station_task,
+            seed,
+            ",".join(map(str, self.ego_bump)),
+            distribution=self.ego_bump_distribution,
+        )
+        self._ego_bump_hidden = tuple(receipt["mount_hidden"])
+        return receipt
+
     def _renderer(self, station: str):
         from raiden_sim.policy.render import BlenderCameras, PlainCameras
 
@@ -387,16 +426,24 @@ class Episode:
                     threads=BLENDER_THREADS,
                 )
                 self.cameras.key = key
-        elif self.cameras is None:
+        elif self.cameras is None or (
+            self.ego_bump is not None and self.cameras.key != self.cameras_key()
+        ):
+            if self.cameras is not None:
+                self.cameras.close()
             self.cameras = PlainCameras(self.world, self.names, self.renderer)
-            self.cameras.key = None
+            self.cameras.key = self.cameras_key()
         self.cameras.world = self.world
         return self.cameras
 
     def cameras_key(self) -> tuple:
-        """What the Blender scene depends on: the cameras' intrinsics."""
+        """Renderer setup: camera intrinsics and per-camera geometry exclusions."""
         return tuple(
-            (n, tuple(np.round(np.asarray(self.world.cameras[n].K, float), 2).ravel()))
+            (
+                n,
+                tuple(np.round(np.asarray(self.world.cameras[n].K, float), 2).ravel()),
+                self.world.cameras[n].hide_geoms,
+            )
             for n in self.names
         )
 
@@ -420,6 +467,7 @@ class Episode:
         condition = layout.condition or {}
         seed = condition.get("seed", ic)  # the evaluations' seed for this IC
         station = self.place_station(condition["demo"])
+        camera_perturbation = self.perturb_camera(seed)
         world = self.world
         for name, value in self._built.items():
             getattr(world.model, name)[:] = value
@@ -582,6 +630,11 @@ class Episode:
             "error": error,
             "query_ticks": queries,
             "trace": trace,
+            **(
+                {"camera_perturbation": camera_perturbation}
+                if camera_perturbation is not None
+                else {}
+            ),
         }
         if out is not None:
             Path(out).mkdir(parents=True, exist_ok=True)

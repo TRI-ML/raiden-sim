@@ -1,0 +1,33 @@
+{
+  "colors": {
+    "bg": "#ffffff",
+    "panel": "#ffffff",
+    "ink": "#111114",
+    "dim": "#6b6a66",
+    "sim": "#386dd9",
+    "real": "#d32d3b",
+    "nominal": "#386dd9",
+    "perturbed": "#d32d3b",
+    "nominal_fill": "#8dafe9",
+    "perturbed_fill": "#e17a90",
+    "nominal_mean": "#386dd9",
+    "perturbed_mean": "#d32d3b",
+    "grid": "#ddddd7",
+    "midline": "#b5b4af"
+  },
+  "policies": {
+    "pi05": "#684cc6",
+    "foundry": "#c68d30",
+    "flexpi": "#529c68",
+    "flexpi_rgb": "#529c68",
+    "cosmos3": "#5d6471",
+    "aspire62_high": "#b14478",
+    "aspire62_low": "#b14478"
+  },
+  "fonts": {
+    "display": "Rajdhani",
+    "ui": "Rajdhani",
+    "mono": "Share Tech Mono"
+  },
+  "condition_mapping": "Nominal left/blue; perturbed camera right/red. Uses the sim/real palette as requested; labels identify the two simulated camera conditions."
+}
