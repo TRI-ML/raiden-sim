@@ -9,6 +9,9 @@ hardware, through Raiden's hardware-backend interface.
 **[Documentation](https://tri-ml.github.io/raiden/sim/)**, the Simulation section
 of the Raiden docs, built from [`docs/guide/`](docs/guide/).
 
+[Camera perturbation experiments](experiments/camera_perturbation/README.md):
+reproduction commands, frozen IC/noise assignments, plotting scripts, CSVs and figures.
+
 **Key features**
 
 - **Nine benchmark tasks**: digital twins of the real stations' tasks, with

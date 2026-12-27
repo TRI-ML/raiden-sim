@@ -1,0 +1,6 @@
+__pycache__/
+runs/
+figures*/
+plotting/figures*/
+plotting/matplotlib_cache/
+*.local.json

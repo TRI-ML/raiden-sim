@@ -16,8 +16,27 @@ import sys
 from raiden_sim.policy.clients import MODELS
 
 
+def _bump_spec(text):
+    import argparse
+
+    from raiden_sim.policy.camera_noise import sample_ego_bump
+
+    try:
+        values = tuple(float(v) for v in text.split(","))
+        if len(values) != 2:
+            raise ValueError("expected two values")
+        sample_ego_bump("validation", 0, *values)
+        return values
+    except ValueError as error:
+        raise argparse.ArgumentTypeError(
+            "Expected nonnegative finite translation_mm,rotation_std_deg"
+        ) from error
+
+
 def _run(args) -> None:
     if not args.task:
+        if args.ego_bump is not None:
+            raise SystemExit("--ego-bump requires --task (an isolated simulation)")
         from raiden_sim.policy.station import run
 
         sys.exit(
@@ -42,6 +61,8 @@ def _run(args) -> None:
         video=not args.no_video,
         prompt=args.prompt,
         assets=args.assets,
+        ego_bump=args.ego_bump,
+        ego_bump_distribution=args.ego_bump_distribution,
     )
     out = Path(args.out)
     try:
@@ -78,6 +99,19 @@ def add_parser(sub) -> None:
     p.add_argument("--seconds", type=float, default=0.0, help="Episode length")
     p.add_argument("--prompt", help="Instead of the task's prompt")
     p.add_argument("--assets", help="Local asset bundle directory")
+    p.add_argument(
+        "--ego-bump",
+        type=_bump_spec,
+        metavar="MM,DEG",
+        help="Move the ego camera per task/IC; reported calibration stays nominal",
+    )
+    p.add_argument(
+        "--ego-bump-distribution",
+        choices=("gauss", "fixed-radius"),
+        default="gauss",
+        help="gauss: MM is per-axis std; fixed-radius: MM is translation length. "
+        "DEG is rotation std in both cases",
+    )
     p.add_argument(
         "--config-dir",
         help="The running station's --config-dir (~/.config/raiden/sim), without --task",

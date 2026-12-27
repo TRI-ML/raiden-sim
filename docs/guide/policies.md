@@ -83,3 +83,16 @@ Without `--task`, the model drives the running `raiden-sim station` like any att
 cameras and its renderer, in real time: a dense model's plan counts from the tick it arrives on, a chunk model's arms
 hold while it plans. A warm-up request comes first (the server compiles the model). An e-stop, `--seconds` or Stop
 holds the arms for a second and sends them home. The grippers report their carriage.
+# Camera perturbations
+
+For isolated task episodes, `--ego-bump 200,7.5 --ego-bump-distribution fixed-radius`
+moves the physical ego camera by exactly 200 mm with a task/IC-specific rotation
+whose signed angle has standard deviation 7.5 degrees. Reported calibration stays
+nominal and wrist poses stay unchanged. Omitting the flags gives the nominal
+control. Without `fixed-radius`, the translation parameter is a per-axis Gaussian
+standard deviation. Result JSON records the sampled transform under
+`camera_perturbation`.
+
+The [experiment package](https://github.com/TRI-ML/raiden-sim/tree/main/experiments/camera_perturbation)
+contains the saved IC assignments, a parallel launcher, CSVs and plotting code.
+Current-main rollouts are distinct from the archived historical results.

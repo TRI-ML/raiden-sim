@@ -4,3 +4,4 @@ __pycache__/
 sim_check/
 .DS_Store
 MUJOCO_LOG.TXT
+/.plotvenv/
